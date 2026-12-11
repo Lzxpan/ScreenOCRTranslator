@@ -1,0 +1,56 @@
+[
+  {
+    "path": "resources/digit.onnx",
+    "bytes": 23307,
+    "sha256": "69A11DDBC715097BB0A267C7EB710A24688A750B812AB0CBF399221CA1605042",
+    "status": "local_delivery_only_pending_distribution_review"
+  },
+  {
+    "path": "resources/ppocrv5_mobile_det.onnx",
+    "bytes": 4826518,
+    "sha256": "A431985659DC921974177A95ADCFBB90FD9E51989A5E04D70D0B75F597B6E61D",
+    "status": "local_delivery_only_pending_distribution_review"
+  },
+  {
+    "path": "resources/ppocrv5_mobile_det_handoff.onnx",
+    "bytes": 14391560,
+    "sha256": "4590F63625695756D8A457F2FC53F73A0344CB7FA07862A5A7D2BBDBAE120D5E",
+    "status": "local_delivery_only_pending_distribution_review"
+  },
+  {
+    "path": "resources/Tesseract.dll",
+    "bytes": 128512,
+    "sha256": "99D6318B43BAD0482AC947F1A7D60C3AFF439A64FB98C004F92FE60D486E6EAC",
+    "status": "local_delivery_only_pending_distribution_review"
+  },
+  {
+    "path": "resources/text_detection_cn_ppocrv3_2023may.onnx",
+    "bytes": 2423490,
+    "sha256": "03F550C6B406FDA8BF54BD8327815F6C7E2EDD98CEA02348C93D879254366587",
+    "status": "local_delivery_only_pending_distribution_review"
+  },
+  {
+    "path": "resources/tessdata/eng.traineddata",
+    "bytes": 15400601,
+    "sha256": "8280AED0782FE27257A68EA10FE7EF324CA0F8D85BD2FD145D1C2B560BCB66BA",
+    "status": "local_delivery_only_pending_distribution_review"
+  },
+  {
+    "path": "resources/tessdata/jpn.traineddata",
+    "bytes": 14330109,
+    "sha256": "36BDF9AC823F5911E624C30D0553E890B8ABC7C31A65B3EF14DA943658C40B79",
+    "status": "local_delivery_only_pending_distribution_review"
+  },
+  {
+    "path": "resources/x64/leptonica-1.82.0.dll",
+    "bytes": 4168192,
+    "sha256": "DFCB3E6ED0B16BC55BFDBCF53543CFE42A354B87C3E35BD3A95EEBF005D73E76",
+    "status": "local_delivery_only_pending_distribution_review"
+  },
+  {
+    "path": "resources/x64/tesseract50.dll",
+    "bytes": 2788352,
+    "sha256": "DE4D04EC75095374D98F5DD7A60D14D7E2E0F76589DB693ECCF7AE658BE8CB2B",
+    "status": "local_delivery_only_pending_distribution_review"
+  }
+]

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="788" viewBox="0 0 960 788">
+<rect width="100%" height="100%" fill="#0b1020"/>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif} .title{font-size:22px;font-weight:700;fill:#f4f7ff}.meta{font-size:12px;fill:#9fb0d0}.node{fill:#18233d;stroke:#71d7ff;stroke-width:1.5}.label{font-size:14px;fill:#f7fbff}.edge{stroke:#b984ff;stroke-width:2;fill:none}.edgeLabel{font-size:11px;fill:#dbc8ff}</style>
+<text class="title" x="32" y="36">依操作方式閱讀譯文</text>
+<rect x="24" y="62" width="912" height="714" rx="18" fill="#10182b" stroke="#253556"/>
+<text class="title" x="48" y="96">兩種操作方式</text>
+<text class="meta" x="48" y="116">擷取與翻譯共用，依操作入口選擇呈現位置</text>
+<rect class="node" x="64" y="140" width="380" height="48" rx="10"/>
+<text class="label" x="80" y="169">全手動拖曳框選</text>
+<rect class="node" x="516" y="140" width="380" height="48" rx="10"/>
+<text class="label" x="532" y="169">查快取，必要時送API</text>
+<rect class="node" x="64" y="216" width="380" height="48" rx="10"/>
+<text class="label" x="80" y="245">原位或既有顯示選項</text>
+<rect class="node" x="516" y="216" width="380" height="48" rx="10"/>
+<text class="label" x="532" y="245">遊戲記憶區域</text>
+<rect class="node" x="64" y="292" width="380" height="48" rx="10"/>
+<text class="label" x="80" y="321">自動或人工取得畫面</text>
+<rect class="node" x="516" y="292" width="380" height="48" rx="10"/>
+<text class="label" x="532" y="321">查快取，必要時送API</text>
+<rect class="node" x="64" y="368" width="380" height="48" rx="10"/>
+<text class="label" x="80" y="397">Reader閱讀譯文</text>
+<path class="edge" d="M254,188 L254,452 L706,452 L706,140"/>
+<text class="edgeLabel" x="48" y="466">擷取指定畫面</text>
+<path class="edge" d="M706,188 L706,474 L254,474 L254,216"/>
+<text class="edgeLabel" x="48" y="488">取得譯文</text>
+<path class="edge" d="M706,264 L706,496 L254,496 L254,292"/>
+<text class="edgeLabel" x="48" y="510">依已設定範圍</text>
+<path class="edge" d="M254,340 L254,518 L706,518 L706,292"/>
+<text class="edgeLabel" x="48" y="532">有效新內容</text>
+<path class="edge" d="M706,340 L706,540 L254,540 L254,368"/>
+<text class="edgeLabel" x="48" y="554">取得譯文</text>
+</svg>

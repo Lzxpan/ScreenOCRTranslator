@@ -1,0 +1,156 @@
+[
+  {
+    "file": "llm-settings.png",
+    "version": "3.3.3.0",
+    "title": "設定翻譯服務與額度",
+    "description": "金鑰欄位不顯示真實內容",
+    "annotated": false
+  },
+  {
+    "file": "manual-settings.png",
+    "version": "3.3.3.0",
+    "title": "手動框選的呈現選項",
+    "description": "快捷鍵依你的操作設定為準",
+    "annotated": false
+  },
+  {
+    "file": "game-management.png",
+    "version": "3.3.3.0",
+    "title": "先選遊戲，再綁定視窗",
+    "description": "新增遊戲及綁定不送 API",
+    "annotated": false
+  },
+  {
+    "file": "region-selection.png",
+    "version": "3.3.3.0",
+    "title": "名稱與內容類型分開設定",
+    "description": "本次為戰鬥區域；保存不送 API",
+    "annotated": false
+  },
+  {
+    "file": "controller-settings.png",
+    "version": "3.3.3.0",
+    "title": "控制器快捷鍵設定",
+    "description": "本圖未設定按鍵；不是實體按鍵示範",
+    "annotated": false
+  },
+  {
+    "file": "reader-current.png",
+    "version": "3.3.3.0",
+    "title": "閱讀目前擷取快照",
+    "description": "遊戲記憶區域使用外部 Reader",
+    "annotated": false
+  },
+  {
+    "file": "reader-history.png",
+    "version": "3.3.3.0",
+    "title": "分遊戲翻譯紀錄",
+    "description": "歷史快照不是目前即時數值",
+    "annotated": false
+  },
+  {
+    "file": "chinese-preview.png",
+    "version": "3.3.3.0",
+    "title": "先看真實預覽，再保存",
+    "description": "行內「健康」改為「健全」；隔離示範",
+    "annotated": false
+  },
+  {
+    "file": "processing-log.png",
+    "version": "3.3.3.0",
+    "title": "匯出問題發生時的 Log",
+    "description": "送出前檢查個人資訊",
+    "annotated": false
+  },
+  {
+    "file": "version-main.png",
+    "version": "3.3.3.0",
+    "title": "遊戲翻譯主畫面",
+    "description": "保留已驗收 EXE 原標題，未重新建置",
+    "annotated": false
+  },
+  {
+    "file": "chinese-result.png",
+    "version": "3.3.3.0",
+    "title": "中文修正立即呈現",
+    "description": "本機修正不增加 HTTP",
+    "annotated": false
+  },
+  {
+    "file": "operation-settings.png",
+    "version": "3.3.3.0",
+    "title": "查看實際手動快捷鍵",
+    "description": "本次補拍使用 Alt＋左鍵",
+    "annotated": false
+  },
+  {
+    "file": "new-game.png",
+    "version": "3.3.3.0",
+    "title": "建立遊戲設定",
+    "description": "獨立教學資料，不改正式遊戲資料",
+    "annotated": false
+  },
+  {
+    "file": "rename-game.png",
+    "version": "3.3.3.0",
+    "title": "更名並保留遊戲身分",
+    "description": "使用「遊戲設定改名」對話窗",
+    "annotated": false
+  },
+  {
+    "file": "delete-confirm.png",
+    "version": "3.3.3.0",
+    "title": "刪除前確認範圍",
+    "description": "本次按「否」取消，未刪除任何遊戲資料",
+    "annotated": false
+  },
+  {
+    "file": "manual-inplace.png",
+    "version": "3.3.3.0",
+    "title": "全手動原位置翻譯",
+    "description": "Alt＋左鍵實際拖曳；字體依框選範圍配置",
+    "annotated": false
+  },
+  {
+    "file": "hero-game-reader.png",
+    "version": "3.3.3.0",
+    "title": "實際遊玩：對話與外部閱讀",
+    "description": "使用者驗收影片 08:20；不是完整訊息成功率",
+    "annotated": false
+  },
+  {
+    "file": "auto-dialogue.png",
+    "version": "3.3.3.0",
+    "title": "新對話與閱讀助手",
+    "description": "使用者驗收影片 08:20，原文及中文並列",
+    "annotated": false
+  },
+  {
+    "file": "battle-reader.png",
+    "version": "3.3.3.0",
+    "title": "有限戰鬥自動翻譯",
+    "description": "使用者驗收影片 06:00；快照標示保留",
+    "annotated": false
+  },
+  {
+    "file": "xxx-template.png",
+    "version": "3.3.3.0",
+    "title": "XXX 不代表當前數字",
+    "description": "桃太郎實機 Reader；動態值應看遊戲原畫",
+    "annotated": false
+  },
+  {
+    "file": "region-guide.png",
+    "version": "3.3.3.0",
+    "title": "框住完整面板，不裁掉文字",
+    "description": "綠框完整；紅框裁缺示意，未送出裁缺圖",
+    "annotated": true
+  },
+  {
+    "file": "video-cover.png",
+    "version": "3.3.3.0",
+    "title": "ScreenOCRTranslator V3.3.3",
+    "description": "繁體中文完整操作教學 · 實際畫面",
+    "annotated": false
+  }
+]

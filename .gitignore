@@ -363,3 +363,9 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# V3.3.3 local-only media and model resources
+Works/ScreenOCRTranslator-V3.3.3/resources/**/*.onnx
+Works/ScreenOCRTranslator-V3.3.3/resources/**/*.dll
+Works/ScreenOCRTranslator-V3.3.3/resources/**/*.traineddata
+Docs/WebsiteSource/preview/
