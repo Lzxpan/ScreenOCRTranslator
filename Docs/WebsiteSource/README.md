@@ -8,7 +8,7 @@
 python build_site.py --output C:\ScreenOCR-Website-Preview --source-only
 ```
 
-開啟輸出Website/index.html。或在Website執行`python -m http.server 8893 --bind 127.0.0.1`。不需npm、資料庫、登入或CDN。程式預設使用相對路徑，可部署靜態服務與子路徑。
+開啟輸出Website/index.html。或在Website執行`python preview_server.py 8893`。不需npm、資料庫、登入或CDN。程式預設使用相對路徑，可部署靜態服務與子路徑。
 
 `content.py`保存操作文字與旁白；`build_site.py`生成HTML、手冊與搜尋資料；`static`保存CSS、互動JS及流程圖。素材檔名與用途見assets-manifest.json。原始碼預覽明確用文字說明未附的截圖／影片／下載，不偽造產品畫面，也不產生失效的下載按鈕。
 

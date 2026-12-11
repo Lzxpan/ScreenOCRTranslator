@@ -13,6 +13,8 @@ for p in [PAGES,HUB/'assets',HUB/'css',HUB/'js',HUB/'videos',SITE/'downloads',OU
     p.mkdir(parents=True,exist_ok=True)
 if Path(__file__).with_name('static').is_dir():
     shutil.copytree(Path(__file__).with_name('static'),HUB,dirs_exist_ok=True)
+if Path(__file__).with_name('preview_server.py').is_file():
+    shutil.copy2(Path(__file__).with_name('preview_server.py'),SITE/'preview_server.py')
 E=html.escape
 nav=''.join(f'<a href="{{prefix}}tutorials/{c["id"]}.html">{E(c["title"])}</a>' for c in CHAPTERS)
 
