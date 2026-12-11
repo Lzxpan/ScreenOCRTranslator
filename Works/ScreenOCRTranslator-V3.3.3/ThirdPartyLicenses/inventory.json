@@ -1,0 +1,110 @@
+{
+  "scope": "Local package metadata and accompanying notices; public distribution not performed",
+  "packages": [
+    {
+      "package": "Clipper2/2.0.0",
+      "license_metadata": "License.txt",
+      "notice_files": [
+        "Clipper2-2.0.0-clipper2.nuspec",
+        "Clipper2-2.0.0-License.txt"
+      ]
+    },
+    {
+      "package": "Microsoft.ML.OnnxRuntime/1.30.0",
+      "license_metadata": "LICENSE",
+      "notice_files": [
+        "Microsoft.ML.OnnxRuntime-1.30.0-microsoft.ml.onnxruntime.nuspec",
+        "Microsoft.ML.OnnxRuntime-1.30.0-LICENSE",
+        "Microsoft.ML.OnnxRuntime-1.30.0-ThirdPartyNotices.txt"
+      ]
+    },
+    {
+      "package": "Microsoft.ML.OnnxRuntime.Managed/1.30.0",
+      "license_metadata": "LICENSE.txt",
+      "notice_files": [
+        "Microsoft.ML.OnnxRuntime.Managed-1.30.0-microsoft.ml.onnxruntime.managed.nuspec",
+        "Microsoft.ML.OnnxRuntime.Managed-1.30.0-LICENSE.txt",
+        "Microsoft.ML.OnnxRuntime.Managed-1.30.0-ThirdPartyNotices.txt"
+      ]
+    },
+    {
+      "package": "Microsoft.NET.ILLink.Tasks/10.0.12",
+      "license_metadata": "MIT",
+      "notice_files": [
+        "Microsoft.NET.ILLink.Tasks-10.0.12-microsoft.net.illink.tasks.nuspec",
+        "Microsoft.NET.ILLink.Tasks-10.0.12-THIRD-PARTY-NOTICES.TXT"
+      ]
+    },
+    {
+      "package": "MouseKeyHook/5.7.1",
+      "license_metadata": "MIT",
+      "notice_files": [
+        "MouseKeyHook-5.7.1-mousekeyhook.nuspec"
+      ]
+    },
+    {
+      "package": "Newtonsoft.Json/13.0.4",
+      "license_metadata": "MIT",
+      "notice_files": [
+        "Newtonsoft.Json-13.0.4-newtonsoft.json.nuspec",
+        "Newtonsoft.Json-13.0.4-LICENSE.md"
+      ]
+    },
+    {
+      "package": "OpenCvSharp5/5.0.0.20261003",
+      "license_metadata": "Apache-2.0",
+      "notice_files": [
+        "OpenCvSharp5-5.0.0.20261003-opencvsharp5.nuspec"
+      ]
+    },
+    {
+      "package": "OpenCvSharp5.runtime.win/5.0.0.20261003",
+      "license_metadata": "Apache-2.0",
+      "notice_files": [
+        "OpenCvSharp5.runtime.win-5.0.0.20261003-opencvsharp5.runtime.win.nuspec"
+      ]
+    },
+    {
+      "package": "System.Configuration.ConfigurationManager/10.0.0",
+      "license_metadata": "MIT",
+      "notice_files": [
+        "System.Configuration.ConfigurationManager-10.0.0-system.configuration.configurationmanager.nuspec",
+        "System.Configuration.ConfigurationManager-10.0.0-THIRD-PARTY-NOTICES.TXT"
+      ]
+    },
+    {
+      "package": "System.Numerics.Tensors/9.0.0",
+      "license_metadata": "MIT",
+      "notice_files": [
+        "System.Numerics.Tensors-9.0.0-system.numerics.tensors.nuspec",
+        "System.Numerics.Tensors-9.0.0-LICENSE.TXT",
+        "System.Numerics.Tensors-9.0.0-THIRD-PARTY-NOTICES.TXT"
+      ]
+    },
+    {
+      "package": "Microsoft.NETCore.App.Runtime.win-x64/10.0.12",
+      "license_metadata": "MIT",
+      "notice_files": [
+        "Microsoft.NETCore.App.Runtime.win-x64-10.0.12-microsoft.netcore.app.runtime.win-x64.nuspec",
+        "Microsoft.NETCore.App.Runtime.win-x64-10.0.12-LICENSE.TXT",
+        "Microsoft.NETCore.App.Runtime.win-x64-10.0.12-THIRD-PARTY-NOTICES.TXT"
+      ]
+    },
+    {
+      "package": "Microsoft.WindowsDesktop.App.Runtime.win-x64/10.0.12",
+      "license_metadata": "MIT",
+      "notice_files": [
+        "Microsoft.WindowsDesktop.App.Runtime.win-x64-10.0.12-microsoft.windowsdesktop.app.runtime.win-x64.nuspec",
+        "Microsoft.WindowsDesktop.App.Runtime.win-x64-10.0.12-LICENSE"
+      ]
+    },
+    {
+      "package": "Tesseract/5.2.0",
+      "license_metadata": "Apache-2.0",
+      "notice_files": [
+        "Tesseract-5.2.0-tesseract.nuspec"
+      ]
+    }
+  ],
+  "embedded_model_runtime_notices": "../embedded-licenses.txt"
+}

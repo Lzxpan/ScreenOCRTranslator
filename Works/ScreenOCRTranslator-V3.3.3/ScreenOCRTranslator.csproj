@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net10.0-windows7.0</TargetFramework><UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>ScreenOCRTranslator</RootNamespace><AssemblyName>ScreenOCRTranslator</AssemblyName>
+    <ApplicationIcon>resources/ScreenTranslator.ico</ApplicationIcon><ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo><EnableDefaultCompileItems>false</EnableDefaultCompileItems><EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
+    <Nullable>disable</Nullable><ImplicitUsings>disable</ImplicitUsings><LangVersion>latest</LangVersion><PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier><SelfContained>true</SelfContained><PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract><IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile><PublishReadyToRun>false</PublishReadyToRun><PublishTrimmed>false</PublishTrimmed>
+    <DefineConstants>$(DefineConstants);B8_OPERAND_TONE;PANEL_TEST_BUILD</DefineConstants><NoWarn>$(NoWarn);NU1510;CA1416</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src/*.cs"/>
+    <PackageReference Include="MouseKeyHook" Version="5.7.1"/><PackageReference Include="Newtonsoft.Json" Version="13.0.4"/>
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="10.0.0"/>
+    <PackageReference Include="OpenCvSharp5" Version="5.0.0.20261003"/><PackageReference Include="OpenCvSharp5.runtime.win" Version="5.0.0.20261003"/>
+    <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.30.0"/><PackageReference Include="Clipper2" Version="2.0.0"/>
+    <Reference Include="Tesseract" HintPath="resources/Tesseract.dll" Private="true"/>
+    <EmbeddedResource Include="resources/Form1.resx" LogicalName="ScreenOCRTranslator.Form1.resources"/>
+    <EmbeddedResource Include="resources/Properties/Resources.resx" LogicalName="ScreenOCRTranslator.Properties.Resources.resources"/>
+    <EmbeddedResource Include="resources/text_detection_cn_ppocrv3_2023may.onnx" LogicalName="ScreenOCRTranslator.Detector.onnx"/>
+    <EmbeddedResource Include="resources/ppocrv5_mobile_det.onnx" LogicalName="ScreenOCRTranslator.DetectorV5.onnx"/>
+    <EmbeddedResource Include="resources/ppocrv5_mobile_det_handoff.onnx" LogicalName="ScreenOCRTranslator.DetectorV5Handoff.onnx"/>
+    <EmbeddedResource Include="resources/digit.onnx" LogicalName="ScreenOCRTranslator.BattleDigitsB8"/>
+    <EmbeddedResource Include="resources/*-LICENSE.txt"/><EmbeddedResource Include="resources/detector-metadata.json"/>
+    <Content Include="resources/tessdata/*" Link="tessdata/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest"/>
+    <Content Include="resources/x64/*" Link="x64/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest"/>
+    <None Include="resources/App.config"/>
+  </ItemGroup>
+  <Target Name="RecordCompilerSources" BeforeTargets="CoreCompile"><WriteLinesToFile File="$(MSBuildProjectDirectory)/evidence/corecompile-current.txt" Lines="@(Compile-&gt;'%(FullPath)')" Overwrite="true" Encoding="UTF-8"/></Target>
+  <Target Name="ExcludeUnusedVideoPlugin" BeforeTargets="_ComputeFilesToBundle"><ItemGroup><ResolvedFileToPublish Remove="@(ResolvedFileToPublish)" Condition="'%(Filename)' == 'opencv_videoio_ffmpeg500_64'"/></ItemGroup></Target>
+</Project>

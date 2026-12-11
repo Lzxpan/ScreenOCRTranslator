@@ -51,4 +51,6 @@
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
   </ItemGroup>
+  <!-- 2026-12-11 Steve Peng：新增獨立V3.3.3維護專案，排除Works來源，避免舊根專案重複編譯；舊版來源集合不變。 -->
+  <ItemGroup><Compile Remove="Works/**/*.cs" /><EmbeddedResource Remove="Works/**/*.resx" /></ItemGroup>
 </Project>

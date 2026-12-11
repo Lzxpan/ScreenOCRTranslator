@@ -1,3 +1,19 @@
+# ScreenOCRTranslator V3.3.3
+
+通用畫面及遊戲翻譯工具。V3.3.3已於2026/12/11獲使用者實機接受：9項正常、1項可接受、0項失敗。保留原已驗收EXE，不重新建置產品或升V3.3.4。
+
+- [V3.3.3維護來源與建置限制](Works/ScreenOCRTranslator-V3.3.3/README.md)
+- [個人網站繁體中文教學原始碼](Docs/WebsiteSource/README.md)
+- 個人網站：https://tools-creative-workshop.lzxpan.chatgpt.site （教學整合尚未公開部署）
+
+已具備全手動框選與原位呈現、記憶區域、對話自動、有限戰鬥、控制器補救、Reader、L1/L2/L3、中文修正及永久歷史。快速訊息可能漏翻，API可能延遲，XXX不是當前數字。這不是100%自動漢化工具。
+
+公開repo只提供已核對的程式與教學來源；模型／runtime二進位、EXE及私人媒體不隨本次提交。完整本機來源與教學包另行交付。產品／模型／遊戲媒體的公開散布條件仍需核對，不將所有歷史工程測試追認為PASS。
+
+以下為舊版文件與既有入口留存；不代表V3.3.3的有效整合來源。請優先使用上方維護入口。
+
+---
+
 # ScreenOCRTranslator<br>
 [![ScreenTranslator使用教學](https://img.youtube.com/vi/OUdjk_U1lEE/0.jpg)](https://www.youtube.com/watch?v=OUdjk_U1lEE)<br>
 

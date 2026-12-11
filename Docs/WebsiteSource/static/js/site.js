@@ -1,0 +1,11 @@
+(()=>{'use strict';
+const root=document.body.dataset.depth==='1'?'../':'./';
+for(const a of document.querySelectorAll('aside nav a'))if(new URL(a.href).pathname===location.pathname)a.setAttribute('aria-current','page');
+const contents=document.querySelector('.contents');if(contents&&matchMedia('(max-width:760px)').matches)contents.open=false;
+const input=document.querySelector('#search'),results=document.querySelector('#search-results');
+input?.addEventListener('input',()=>{results.replaceChildren();const term=input.value.normalize('NFKC').trim().toLocaleLowerCase();if(!term)return;const found=(window.SEARCH_DATA||[]).filter(x=>(x.title+' '+x.text).normalize('NFKC').toLocaleLowerCase().includes(term));const status=document.createElement('p');status.textContent=found.length?`找到 ${found.length} 個章節`:'沒有符合的章節；請試「框選」「歷史」或「額度」。';results.append(status);for(const x of found){const a=document.createElement('a');a.href=root+x.url;a.textContent=x.title;results.append(a);}});
+const dialog=document.querySelector('#image-dialog');let previous;
+for(const a of document.querySelectorAll('.zoom-image'))a.addEventListener('click',e=>{if(!dialog?.showModal)return;e.preventDefault();previous=a;const source=a.querySelector('img');dialog.querySelector('img').src=a.href;dialog.querySelector('img').alt=source.alt;dialog.querySelector('#image-title').textContent=source.alt;dialog.showModal();});
+dialog?.querySelector('button').addEventListener('click',()=>dialog.close());dialog?.addEventListener('close',()=>previous?.focus());
+for(const b of document.querySelectorAll('[data-chapter]'))b.addEventListener('click',()=>{const v=document.querySelector('#tutorial-video'),time=Number(b.dataset.time);if(!v||!Number.isFinite(time)){return;}v.currentTime=time;v.play().catch(()=>{});v.focus();});
+})();
