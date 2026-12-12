@@ -1,11 +1,34 @@
 # ScreenOCRTranslator V3.3.3
 
-通用畫面及遊戲翻譯工具。V3.3.3已於2026/12/11獲使用者實機接受：9項正常、1項可接受、0項失敗。保留原已驗收EXE，不重新建置產品或升V3.3.4。
+框選文章或遊戲畫面，取得繁體中文譯文。遊戲可保存對話與戰鬥區域，搭配自動翻譯或控制器操作。
+
+**Windows x64 · 檔案版本 3.3.3.0**
+
+**[下載程式（EXE）](https://github.com/Lzxpan/ScreenOCRTranslator/releases/download/v3.3.3/ScreenOCRTranslator-V3.3.3.exe)** · **[下載完整來源 ZIP](https://github.com/Lzxpan/ScreenOCRTranslator/releases/download/v3.3.3/ScreenOCRTranslator-V3.3.3-source.zip)** · **[觀看教學影片](https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/video)**
+
+[完整操作教學](https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/) · [版本說明](https://github.com/Lzxpan/ScreenOCRTranslator/releases/tag/v3.3.3)
+
+## SHA-256
+
+程式：`ScreenOCRTranslator-V3.3.3.exe`
+
+```text
+83B5EAE70646589F3C7A17DF5ADD99903D8B1558327380B204897A7833B46A10
+```
+
+完整來源：`ScreenOCRTranslator-V3.3.3-source.zip`
+
+```text
+8C470EF83AEA6400FE560C1740674AF57348CDFB7C51FDC0C245B019826D1535
+```
+
+[下載 SHA256SUMS.txt](https://github.com/Lzxpan/ScreenOCRTranslator/releases/download/v3.3.3/SHA256SUMS.txt)。完整來源 ZIP 包含建置所需的模型與執行資源，請下載上方具名附件；GitHub 自動產生的「Source code」壓縮檔不包含相同資源。
+
+## 原始碼與教學
 
 - [V3.3.3維護來源與建置限制](Works/ScreenOCRTranslator-V3.3.3/README.md)
 - [個人網站繁體中文教學原始碼](Docs/WebsiteSource/README.md)
-- [個人網站：下載與操作教學](https://tools-creative-workshop.lzxpan.chatgpt.site/)
-- [V3.3.3 EXE與完整來源ZIP](https://github.com/Lzxpan/ScreenOCRTranslator/releases/tag/v3.3.3)
+- [個人網站](https://tools-creative-workshop.lzxpan.chatgpt.site/)
 
 已具備全手動框選與原位呈現、記憶區域、對話自動、有限戰鬥、控制器補救、Reader、L1/L2/L3、中文修正及永久歷史。快速訊息可能漏翻，API可能延遲，XXX不是當前數字。這不是100%自動漢化工具。
 
