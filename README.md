@@ -4,11 +4,12 @@
 
 - [V3.3.3維護來源與建置限制](Works/ScreenOCRTranslator-V3.3.3/README.md)
 - [個人網站繁體中文教學原始碼](Docs/WebsiteSource/README.md)
-- 個人網站：https://tools-creative-workshop.lzxpan.chatgpt.site （教學整合尚未公開部署）
+- [個人網站：下載與操作教學](https://tools-creative-workshop.lzxpan.chatgpt.site/)
+- [V3.3.3 EXE與完整來源ZIP](https://github.com/Lzxpan/ScreenOCRTranslator/releases/tag/v3.3.3)
 
 已具備全手動框選與原位呈現、記憶區域、對話自動、有限戰鬥、控制器補救、Reader、L1/L2/L3、中文修正及永久歷史。快速訊息可能漏翻，API可能延遲，XXX不是當前數字。這不是100%自動漢化工具。
 
-公開repo只提供已核對的程式與教學來源；模型／runtime二進位、EXE及私人媒體不隨本次提交。完整本機來源與教學包另行交付。產品／模型／遊戲媒體的公開散布條件仍需核對，不將所有歷史工程測試追認為PASS。
+程式維護來源位於 `Works/ScreenOCRTranslator-V3.3.3`，現行網站來源位於 `Docs/WebsiteSource/published`。已驗收EXE及包含必要模型與執行資源的完整來源ZIP放在上方Release。私人Log、API憑證、翻譯歷史與原始測試影片不包含在網站來源中；第三方資源仍依各自授權文字使用。
 
 以下為舊版文件與既有入口留存；不代表V3.3.3的有效整合來源。請優先使用上方維護入口。
 

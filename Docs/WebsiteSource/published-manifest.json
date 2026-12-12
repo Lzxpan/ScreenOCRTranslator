@@ -1,0 +1,472 @@
+{
+  "site": "https://tools-creative-workshop.lzxpan.chatgpt.site",
+  "sites_source_commit": "45b3ec18016569d7f528f439d60452c3349bc921",
+  "sites_version": 5,
+  "files": [
+    {
+      "path": "downloads/licenses/Clipper2-2.0.0-clipper2.nuspec",
+      "bytes": 1125,
+      "sha256": "8B8DF83F99440179D7D18F8D78B52EC7BAE5F2B4097C3B0DFB941B18335D9BBD"
+    },
+    {
+      "path": "downloads/licenses/Clipper2-2.0.0-License.txt",
+      "bytes": 1359,
+      "sha256": "36266A8FD073568394CB81CDB2B124F7FDAE2C64C1A7ED09DB34B4D22EFA2951"
+    },
+    {
+      "path": "downloads/licenses/Clipper2-LICENSE.txt",
+      "bytes": 1359,
+      "sha256": "36266A8FD073568394CB81CDB2B124F7FDAE2C64C1A7ED09DB34B4D22EFA2951"
+    },
+    {
+      "path": "downloads/licenses/Detector-NOTICE-LICENSE.txt",
+      "bytes": 1157,
+      "sha256": "06D2D3A16B0D0BF5CB4D25B7DC373E956E3340EE89A68BFF4561AE6DFD9745B2"
+    },
+    {
+      "path": "downloads/licenses/inventory.json",
+      "bytes": 3829,
+      "sha256": "BFCFEA4F7DE2B64326F0A29EA9722EAF24933C23DCE3A51A45A0A89D9F9D96EC"
+    },
+    {
+      "path": "downloads/licenses/Leptonica-LICENSE.txt",
+      "bytes": 1521,
+      "sha256": "87829ABB5BBB00B55A107365DA89E9A33F86C4250169E5A1E5588505BE7D5806"
+    },
+    {
+      "path": "downloads/licenses/Microsoft.ML.OnnxRuntime-1.30.0-LICENSE",
+      "bytes": 1094,
+      "sha256": "C250D6278F0B47A6439FB7592B08B58A55EB9F535AA49A1DB63211C3F982B674"
+    },
+    {
+      "path": "downloads/licenses/Microsoft.ML.OnnxRuntime-1.30.0-microsoft.ml.onnxruntime.nuspec",
+      "bytes": 2204,
+      "sha256": "66483D35AF4DDCA2A20D337DE51A761F960395570E2BACEFB2EA6DC95F6861E1"
+    },
+    {
+      "path": "downloads/licenses/Microsoft.ML.OnnxRuntime-1.30.0-ThirdPartyNotices.txt",
+      "bytes": 344457,
+      "sha256": "C53A76501EF60DB6F865F20599F220761201AC4057683ACEFDAB37D861B86622"
+    },
+    {
+      "path": "downloads/licenses/Microsoft.ML.OnnxRuntime.Managed-1.30.0-LICENSE.txt",
+      "bytes": 1094,
+      "sha256": "C250D6278F0B47A6439FB7592B08B58A55EB9F535AA49A1DB63211C3F982B674"
+    },
+    {
+      "path": "downloads/licenses/Microsoft.ML.OnnxRuntime.Managed-1.30.0-microsoft.ml.onnxruntime.managed.nuspec",
+      "bytes": 2274,
+      "sha256": "24BFB0B8167B48EC043D525E73EF755EFBBD161878AEE5E1A18C2ADAD2484053"
+    },
+    {
+      "path": "downloads/licenses/Microsoft.ML.OnnxRuntime.Managed-1.30.0-ThirdPartyNotices.txt",
+      "bytes": 344457,
+      "sha256": "C53A76501EF60DB6F865F20599F220761201AC4057683ACEFDAB37D861B86622"
+    },
+    {
+      "path": "downloads/licenses/Microsoft.NET.ILLink.Tasks-10.0.12-microsoft.net.illink.tasks.nuspec",
+      "bytes": 970,
+      "sha256": "BF5762457B552FED442157EB53C6C6693DED498ECFD5581A77CBDB3898BDA628"
+    },
+    {
+      "path": "downloads/licenses/Microsoft.NET.ILLink.Tasks-10.0.12-THIRD-PARTY-NOTICES.TXT",
+      "bytes": 78041,
+      "sha256": "6D15E10A101C6BFFF2AB4429ED061BF76C456FC4B23AD6B03E0D0F8377148A21"
+    },
+    {
+      "path": "downloads/licenses/Microsoft.NETCore.App.Runtime.win-x64-10.0.12-LICENSE.TXT",
+      "bytes": 1139,
+      "sha256": "D7A68596AB69B06F51CA278A6545148E4269A9381C26D597C13DF5D88E08CF5B"
+    },
+    {
+      "path": "downloads/licenses/Microsoft.NETCore.App.Runtime.win-x64-10.0.12-microsoft.netcore.app.runtime.win-x64.nuspec",
+      "bytes": 1022,
+      "sha256": "2649FC5FCB95C80F991B6D47AD8E10B772923249E87D98F409CA54CEE548C379"
+    },
+    {
+      "path": "downloads/licenses/Microsoft.NETCore.App.Runtime.win-x64-10.0.12-THIRD-PARTY-NOTICES.TXT",
+      "bytes": 78041,
+      "sha256": "6D15E10A101C6BFFF2AB4429ED061BF76C456FC4B23AD6B03E0D0F8377148A21"
+    },
+    {
+      "path": "downloads/licenses/Microsoft.WindowsDesktop.App.Runtime.win-x64-10.0.12-LICENSE",
+      "bytes": 1137,
+      "sha256": "A89886665765362EB77E0F8E26602C924520041D1711B2EEDC136434FE4D01AB"
+    },
+    {
+      "path": "downloads/licenses/Microsoft.WindowsDesktop.App.Runtime.win-x64-10.0.12-microsoft.windowsdesktop.app.runtime.win-x64.nuspec",
+      "bytes": 916,
+      "sha256": "07565A5CD782179E3B8C356CECA851796D8353C10A1EF14A400D43AC1ADD00CF"
+    },
+    {
+      "path": "downloads/licenses/MouseKeyHook-5.7.1-mousekeyhook.nuspec",
+      "bytes": 1975,
+      "sha256": "EA703B70EC5921205548935D0AA9CA2626E5815853E6D54BB1B2BF74E4E5C8AD"
+    },
+    {
+      "path": "downloads/licenses/MouseKeyHook-LICENSE.txt",
+      "bytes": 1087,
+      "sha256": "9075D322870B055246FA8484E35A0B193ABB01DC9BC6B3C77A2F9A5C3BBE5986"
+    },
+    {
+      "path": "downloads/licenses/Newtonsoft.Json-13.0.4-LICENSE.md",
+      "bytes": 1104,
+      "sha256": "B98A397897FF55F76CDDC380041507A95A896B2946E0188703BF0496793D6516"
+    },
+    {
+      "path": "downloads/licenses/Newtonsoft.Json-13.0.4-newtonsoft.json.nuspec",
+      "bytes": 2413,
+      "sha256": "F4BC224D57A21FB481F1DC655C3FDE6F2E5B8CE80A9448E74A5721A51932ADF3"
+    },
+    {
+      "path": "downloads/licenses/OnnxRuntime-LICENSE.txt",
+      "bytes": 1094,
+      "sha256": "C250D6278F0B47A6439FB7592B08B58A55EB9F535AA49A1DB63211C3F982B674"
+    },
+    {
+      "path": "downloads/licenses/OpenCV-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30"
+    },
+    {
+      "path": "downloads/licenses/OpenCvSharp-LICENSE.txt",
+      "bytes": 11336,
+      "sha256": "93A73400A67BA64071D073386C96B21DA8D8265574DE0C71520061F741B0D645"
+    },
+    {
+      "path": "downloads/licenses/OpenCvSharp5-5.0.0.20261003-opencvsharp5.nuspec",
+      "bytes": 1178,
+      "sha256": "2B47574E31B899A1B99E4863D77528991AA8499946CAFC214D759A1902BCF272"
+    },
+    {
+      "path": "downloads/licenses/OpenCvSharp5.runtime.win-5.0.0.20261003-opencvsharp5.runtime.win.nuspec",
+      "bytes": 1132,
+      "sha256": "1FE3CD034059C3D3430A648A84037969E970271F3B1201612414C013C6A3BB7A"
+    },
+    {
+      "path": "downloads/licenses/PP-OCR-LICENSE.txt",
+      "bytes": 11437,
+      "sha256": "609AAAC97719DA6B71CD3FFD08B5DE08B75F582E5C50A196FAB522B6D5087714"
+    },
+    {
+      "path": "downloads/licenses/rebuilt-embedded.txt",
+      "bytes": 38074,
+      "sha256": "D8B30D9AECDAA905AE8E9A24A0FDB6F88E04C0BAD3393DFA6CC357E0795E1BBC"
+    },
+    {
+      "path": "downloads/licenses/sources.json",
+      "bytes": 1358,
+      "sha256": "E32A359C27947426CE28ABA4AEA45FD1F5E9F37AA8DA8C25973528133A6C59BE"
+    },
+    {
+      "path": "downloads/licenses/System.Configuration.ConfigurationManager-10.0.0-system.configuration.configurationmanager.nuspec",
+      "bytes": 2381,
+      "sha256": "5187EDC01D086F5DEF838D627524927EF7C7F88EC1FC39B449CC31504DCF8B1C"
+    },
+    {
+      "path": "downloads/licenses/System.Configuration.ConfigurationManager-10.0.0-THIRD-PARTY-NOTICES.TXT",
+      "bytes": 78041,
+      "sha256": "6D15E10A101C6BFFF2AB4429ED061BF76C456FC4B23AD6B03E0D0F8377148A21"
+    },
+    {
+      "path": "downloads/licenses/System.Numerics.Tensors-9.0.0-LICENSE.TXT",
+      "bytes": 1139,
+      "sha256": "D7A68596AB69B06F51CA278A6545148E4269A9381C26D597C13DF5D88E08CF5B"
+    },
+    {
+      "path": "downloads/licenses/System.Numerics.Tensors-9.0.0-system.numerics.tensors.nuspec",
+      "bytes": 1482,
+      "sha256": "52F3AC41D9235CA1E544E27145AEEEF36C2DC2159C33936932D5F9C34267A14E"
+    },
+    {
+      "path": "downloads/licenses/System.Numerics.Tensors-9.0.0-THIRD-PARTY-NOTICES.TXT",
+      "bytes": 75640,
+      "sha256": "40686C6447A7D5B5D3693068E4571B5F483D7ED335AEEE773EF662440DE4C5D5"
+    },
+    {
+      "path": "downloads/licenses/tessdata-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30"
+    },
+    {
+      "path": "downloads/licenses/Tesseract-5-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30"
+    },
+    {
+      "path": "downloads/licenses/Tesseract-5.2.0-tesseract.nuspec",
+      "bytes": 1447,
+      "sha256": "DC5CAAB65EEC3EBFA14823CCACAF6C2E8E090DE688540F5179133D1E62AA534C"
+    },
+    {
+      "path": "downloads/licenses/Tesseract-wrapper-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30"
+    },
+    {
+      "path": "downloads/third-party-notices.html",
+      "bytes": 4791,
+      "sha256": "49F9E01B33769C4E08FA9AA133DB81ECE234D2DA3DAA7DB7ADB1957C18ECEB8C"
+    },
+    {
+      "path": "index.html",
+      "bytes": 12391,
+      "sha256": "5DE4E56C644393B0DA498E1A980E5FDF99ECCC7D93542630419ACCD346A79888"
+    },
+    {
+      "path": "screenocrtranslator/assets/favicon.svg",
+      "bytes": 248,
+      "sha256": "1699BB6890E5A5F9EB8354D8E89D0ABAFDE776199F793A6174220E09071B0ABC"
+    },
+    {
+      "path": "screenocrtranslator/assets/operation-flow.svg",
+      "bytes": 2288,
+      "sha256": "12B1CD71BD362C6FA7D0AE553E9D138E009DCDB558F5F25A025D127C29CDE762"
+    },
+    {
+      "path": "screenocrtranslator/css/site.css",
+      "bytes": 6591,
+      "sha256": "E8B22D523A5D990A920B93BE4A41C9CEE6ACBA59D55DEC66B6754E5E8ECE62C6"
+    },
+    {
+      "path": "screenocrtranslator/index.html",
+      "bytes": 6941,
+      "sha256": "580B0890CC276EBDF0FCE88EB2174F66E19AE7AA39DDDA2FB76B963EF070D852"
+    },
+    {
+      "path": "screenocrtranslator/js/search-data.js",
+      "bytes": 15741,
+      "sha256": "85E20392515C78F2D91EF781BB043D6D761000639E158BB6D3CD7D007F9B34C6"
+    },
+    {
+      "path": "screenocrtranslator/js/site.js",
+      "bytes": 2928,
+      "sha256": "63817C4B01F0D4E2332AA12E275008306D65CDB3A9BBB5552BA053EC708142B4"
+    },
+    {
+      "path": "screenocrtranslator/manual.html",
+      "bytes": 25563,
+      "sha256": "92425E14864DA0452A318F68ED1D39C9FCB60B6825CA9516542E0F1E00C0FB25"
+    },
+    {
+      "path": "screenocrtranslator/transcript.html",
+      "bytes": 11155,
+      "sha256": "71769BDE815FA91E4D83974E2448EBA4ECAD039F1B39C896DC7F7785330B8814"
+    },
+    {
+      "path": "screenocrtranslator/tutorials/automatic.html",
+      "bytes": 5370,
+      "sha256": "CA8F5589D04026562BEE9979F129E730E0CAB641E98A3A5C8DCC4024051CFE35"
+    },
+    {
+      "path": "screenocrtranslator/tutorials/cache-history.html",
+      "bytes": 5338,
+      "sha256": "0FAF98A2CCE200859ABA035ABE897D6E05B94C18C8B55EDC8E47A1363AA552AD"
+    },
+    {
+      "path": "screenocrtranslator/tutorials/controller.html",
+      "bytes": 4961,
+      "sha256": "9FE369564CEDCD52DE1CF7D8F21DE1ECA30DC98AD055DDE67B5E19F80C21A491"
+    },
+    {
+      "path": "screenocrtranslator/tutorials/downloads.html",
+      "bytes": 7553,
+      "sha256": "0C5BF023F57F2A9433E51F6119068DEA2672E0B0A4D14486E0E4CAF8889B27C0"
+    },
+    {
+      "path": "screenocrtranslator/tutorials/faq.html",
+      "bytes": 5876,
+      "sha256": "A55704423C918D316469365AD86CCAB4EBE2756E2452DA810D6F68CF5837E01C"
+    },
+    {
+      "path": "screenocrtranslator/tutorials/games.html",
+      "bytes": 4770,
+      "sha256": "8089B65D6C7A393B80F0A160D58107F2FA3CCA7747CC1DC88D3455EE8602BEC5"
+    },
+    {
+      "path": "screenocrtranslator/tutorials/glossary.html",
+      "bytes": 5454,
+      "sha256": "D83922C9F193D39CAF53ED43CD34930CB61E4C0E420E5470B8235026661BDF11"
+    },
+    {
+      "path": "screenocrtranslator/tutorials/llm.html",
+      "bytes": 4972,
+      "sha256": "945F8A2D88DB5A754C92CA1BB50F8A50B279927E6C13F4810525D53866463ACC"
+    },
+    {
+      "path": "screenocrtranslator/tutorials/manual.html",
+      "bytes": 5245,
+      "sha256": "59EE47142B641DCA5769A933A6AC4EBAC1812C330A3745934C4A1D9755437C21"
+    },
+    {
+      "path": "screenocrtranslator/tutorials/quick-start.html",
+      "bytes": 4891,
+      "sha256": "B98C2887E163C182DB226871E477398E6C580FE5341C7FE8E2381691B65E756A"
+    },
+    {
+      "path": "screenocrtranslator/tutorials/reader.html",
+      "bytes": 4886,
+      "sha256": "688F70002424F5230D1E14D96C26505666265006332F4FD81EF667FF72C9E712"
+    },
+    {
+      "path": "screenocrtranslator/tutorials/regions.html",
+      "bytes": 5569,
+      "sha256": "D1695E278FA68C15050EFAC4DDB39FBD84DB60D5AF06F50A5134C8966FA09B0C"
+    },
+    {
+      "path": "screenocrtranslator/video.html",
+      "bytes": 5391,
+      "sha256": "D0DAAD5A79C283433FABCB258B7958AEDB8EA477ABAB3EA836685B4317D763A5"
+    },
+    {
+      "path": "screenocrtranslator/videos/tutorial.srt",
+      "bytes": 7976,
+      "sha256": "5C453ADB07FD40D3E511452D584C74C7F59CC3887C3787081EE9F2079282A67D"
+    },
+    {
+      "path": "screenocrtranslator/videos/tutorial.vtt",
+      "bytes": 7986,
+      "sha256": "A495EF07FB8827B969C3F46B330700E6ECF33D3B8FEC3C1350577C915D859DFF"
+    }
+  ],
+  "media": [
+    {
+      "path": "screenocrtranslator/assets/auto-dialogue.png",
+      "bytes": 2112588,
+      "sha256": "4C46CB3C01E25C48ED3BDAF7B50FAC5C5B5FD4C899162A1BDF100F591D52D0FB",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/auto-dialogue.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/battle-reader.png",
+      "bytes": 1976759,
+      "sha256": "E1EBFCBED627E6E7C49153D3BCA112F35BE96E38192A386211BFF37F6C56616E",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/battle-reader.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/chinese-preview.png",
+      "bytes": 37100,
+      "sha256": "300BECEB0C44CA0FCDEA7DCCFD9E2BA3D9A010AA93EE65EB0DC3D5E6E3C8FB12",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/chinese-preview.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/chinese-result.png",
+      "bytes": 40110,
+      "sha256": "4C1DCC972DBFA9B00CF76DF18168E3E4BC4A0FCC64E280F4932F49FE5B882C8D",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/chinese-result.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/controller-settings.png",
+      "bytes": 58818,
+      "sha256": "775981FF40CA2A09EA05C7DFEA26AC201679EEFC841E78FE13DA256BFF2D5EA5",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/controller-settings.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/delete-confirm.png",
+      "bytes": 17068,
+      "sha256": "93FFEA3CBB63880655E0F552E712D806366C376C724E85AE3751C66BB43513F5",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/delete-confirm.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/game-management.png",
+      "bytes": 54590,
+      "sha256": "3BDAB99BCB12049849D51DD9FC0D12C5223E4F503CF37DF0646E1889D600A607",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/game-management.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/hero-game-reader.png",
+      "bytes": 2115810,
+      "sha256": "2115AF15232BACCD787F83BC7ED33BFD7A02EC2C064C0044B972484982A3DBD6",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/hero-game-reader.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/llm-settings.png",
+      "bytes": 65190,
+      "sha256": "2D40E3BB16AB4365C65511085AD440CFA4A9E2F4458629E478AF71897375F1DF",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/llm-settings.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/manual-inplace.png",
+      "bytes": 25303,
+      "sha256": "64DC30E6973DBCF784EBC4775431F1938FFA878ACEDF069490FF3878EEA7E8AB",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/manual-inplace.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/manual-settings.png",
+      "bytes": 35362,
+      "sha256": "B69C8D9F6ECD9F77693D4864D9863DB6521ECFCEF36AD289A8A4D9174A05C580",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/manual-settings.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/new-game.png",
+      "bytes": 14429,
+      "sha256": "30157F73C37158CD4A34B72A056BC27FD8525801498E83B147A07BAEEDF65A75",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/new-game.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/operation-settings.png",
+      "bytes": 58844,
+      "sha256": "B2931ED74734134629F9BE67E38C9244807ACBFA7EA5249A96EDEC4B35A37098",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/operation-settings.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/processing-log.png",
+      "bytes": 74782,
+      "sha256": "D775E8DBC01ED8F55A0A95CC201892E1F8A29974C6634EAC36F905FAAFCEA685",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/processing-log.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/reader-current.png",
+      "bytes": 41416,
+      "sha256": "DEB35E36C458DE664C2F925193CB684D15182DF00671BA909274B0F36CED5D12",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/reader-current.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/reader-history.png",
+      "bytes": 44421,
+      "sha256": "F77AFD1FEA18E72DB9919BFC02D92AB0DBED210D2907982637C8CA3B2A83EF30",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/reader-history.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/region-guide.png",
+      "bytes": 1422867,
+      "sha256": "8B645058C5BB60E9569BC17975EA1FD461599329E02A7D220B15BF4D73BEFFD0",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/region-guide.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/region-selection.png",
+      "bytes": 16797,
+      "sha256": "8ED39C3DF34B0DF9DE90899BEE3F5818478C9F3D1E1F67F048B5E1334EC6014C",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/region-selection.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/rename-game.png",
+      "bytes": 14949,
+      "sha256": "1FCA96D0C283E5EC85EABD09C79971F85D4D0C7BA9B7550B3C127EF8B3656A98",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/rename-game.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/version-main.png",
+      "bytes": 54316,
+      "sha256": "45B3448C41890C4019ADEF86F417B9B61B71DE213F52D58B956F7E5FE42E9980",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/version-main.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/video-cover.png",
+      "bytes": 2112862,
+      "sha256": "FDC9CBBB4DE229AB5D34CAB4C4225235B37BF83F103AAB59029A59F59BC2FD93",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/video-cover.png"
+    },
+    {
+      "path": "screenocrtranslator/assets/xxx-template.png",
+      "bytes": 33329,
+      "sha256": "5A4B53ED6A22C4CAC98E2DDD56B36BD9AB0012EE1B3134EC6FE83014C972F735",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/xxx-template.png"
+    },
+    {
+      "path": "screenocrtranslator/videos/tutorial.mp4",
+      "bytes": 25412878,
+      "sha256": "20400D5AF59D611FD4F269E6AAB6072D14B6D6425666C615B48A834EE7368B71",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/videos/tutorial.mp4"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Microsoft.ML.OnnxRuntime</id>
+    <version>1.30.0</version>
+    <authors>Microsoft</authors>
+    <owners>Microsoft</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <icon>ORT_icon_for_light_bg.png</icon>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/Microsoft/onnxruntime</projectUrl>
+    <description>This package contains native shared library artifacts for all supported platforms of ONNX Runtime.</description>
+    <releaseNotes>Release Def:
+	Branch: refs/heads/rel-1.30.0
+	Commit: f2c39fe2f838cf35ce7da92824f5a5e3ee6e88a7
+	Build: https://aiinfra.visualstudio.com/Lotus/_build/results?buildId=1412493</releaseNotes>
+    <copyright>© Microsoft Corporation. All rights reserved.</copyright>
+    <tags>native ONNX Runtime ONNXRuntime Machine Learning MachineLearning</tags>
+    <repository type="git" url="https://github.com/Microsoft/onnxruntime.git" commit="f2c39fe2f838cf35ce7da92824f5a5e3ee6e88a7" />
+    <dependencies>
+      <group targetFramework=".NETCoreApp0.0">
+        <dependency id="Microsoft.ML.OnnxRuntime.Managed" version="1.30.0" />
+      </group>
+      <group targetFramework=".NETStandard0.0">
+        <dependency id="Microsoft.ML.OnnxRuntime.Managed" version="1.30.0" />
+      </group>
+      <group targetFramework=".NETFramework0.0">
+        <dependency id="Microsoft.ML.OnnxRuntime.Managed" version="1.30.0" />
+      </group>
+      <group targetFramework="native0.0" />
+      <group targetFramework="net9.0-android35.0">
+        <dependency id="Microsoft.ML.OnnxRuntime.Managed" version="1.30.0" />
+      </group>
+      <group targetFramework="net9.0-ios18.0">
+        <dependency id="Microsoft.ML.OnnxRuntime.Managed" version="1.30.0" />
+      </group>
+      <group targetFramework="net9.0-maccatalyst18.0">
+        <dependency id="Microsoft.ML.OnnxRuntime.Managed" version="1.30.0" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

@@ -1,17 +1,40 @@
-# 個人網站教學原始碼
+# ScreenOCRTranslator 教學網站
 
-整合目標：https://tools-creative-workshop.lzxpan.chatgpt.site 。既有首頁來源與風格保留，增加ScreenOCRTranslator V3.3.3入口、12章操作教學、影片／文字稿／完整手冊。此提交沒有部署該網站。
+[開啟網站](https://tools-creative-workshop.lzxpan.chatgpt.site/)
 
-用Python標準函式庫生成可離線開啟的原始碼預覽：
+`published/` 保存目前線上的 HTML、CSS、JavaScript、字幕、流程圖及授權文字。對應 Sites 第5版，來源 commit 為 `45b3ec18016569d7f528f439d60452c3349bc921`。
+
+首頁可直接下載 V3.3.3 EXE、完整來源 ZIP，或開啟教學影片。下載頁保留版本、檔案大小及 SHA-256；完整來源包使用 GitHub Release 的具名附件，與 GitHub 自動產生的 Source code ZIP 不同。
+
+## 取得現行頁面
+
+在這個資料夾執行，輸出位置請選新的資料夾：
 
 ```powershell
-python build_site.py --output C:\ScreenOCR-Website-Preview --source-only
+python build_site.py --published --output C:\ScreenOCR-Website-Current
 ```
 
-開啟輸出Website/index.html。或在Website執行`python preview_server.py 8893`。不需npm、資料庫、登入或CDN。程式預設使用相對路徑，可部署靜態服務與子路徑。
+頁面會放在 `C:\ScreenOCR-Website-Current\Website`。這個指令只複製清單內的現行檔案，並核對 SHA-256，不重新套用舊版版型。
 
-`content.py`保存操作文字與旁白；`build_site.py`生成HTML、手冊與搜尋資料；`static`保存CSS、互動JS及流程圖。素材檔名與用途見assets-manifest.json。原始碼預覽明確用文字說明未附的截圖／影片／下載，不偽造產品畫面，也不產生失效的下載按鈕。
+## 補上教學圖片與影片
 
-完整本機網站另有22張真實圖片、1080p合成教學、繁體中文字幕及真正下載檔。旁白採用使用者確認的Clear聲音，分段生成並依音檔實際長度排字幕。遊戲原圖、影片、語音及二進位未隨本次GitHub更新公開。完整媒體與產品散布核對完成並獲使用者發布確認後，將相符檔案放回assets、videos及downloads，再使用非source-only模式生成正式頁面。
+這個來源目錄不包含原始測試影片、私人 Log、憑證、截圖及大型影片。網站已公開的22張教學圖片與1部成片另列在 `published-manifest.json`，包含相對路徑、公開網址、大小及 SHA-256。
 
-EXE與完整來源ZIP超過Cloudflare靜態資源的25MiB單檔上限，需另決定大檔下載位置；影片則按最後輸出的實際大小檢查。不要將完整本機包直接部署。GitHub原始碼合併不等於個人網站／影片公開。
+若已備妥網站的公開教學素材，使用另一個新的輸出資料夾：
+
+```powershell
+python build_site.py --published --output C:\ScreenOCR-Website-Full --media-source C:\ScreenOCR-Public-Media
+python check_preview.py C:\ScreenOCR-Website-Full\Website
+```
+
+`--media-source` 指向的資料夾需保留清單中的相對路徑，例如 `screenocrtranslator\videos\tutorial.mp4`。只複製列出的公開素材，雜湊不符時停止；不會掃描或收集其他檔案。
+
+素材齊全後，可直接開啟 `Website\index.html`，或在該資料夾執行 `python -m http.server 8893 --bind 127.0.0.1`。沒有素材時，文字與下載連結仍可查看，圖片及影片不會完整顯示；可直接到線上網站閱讀。
+
+## 修改與發布
+
+修改現役網站時以 `published/` 為準，並更新清單中受影響檔案的大小與 SHA-256。發布前檢查首頁入口、下載頁、影片、相對連結，以及桌面與手機版面。
+
+`content.py`、`personal-home.html`、`static/` 及產生器的原有模式保留較早的教學產生方式；它們不代表目前線上內容。不要用舊模式的輸出覆蓋現役網站。
+
+這份來源不含部署憑證或個人帳號設定。同步 GitHub 不會自動發布到 Sites；網站更新需另行完成部署。
