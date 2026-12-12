@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>ScreenOCRTranslator.Checks</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <EnableDefaultNoneItems>false</EnableDefaultNoneItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="CacheFirstMatrix.cs" />
+    <Reference Include="ScreenOCRTranslator"><HintPath>$(ProductBin)/ScreenOCRTranslator.dll</HintPath></Reference>
+    <Reference Include="Newtonsoft.Json"><HintPath>$(ProductBin)/Newtonsoft.Json.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,22 @@
+ScreenOCRTranslator detection-only dependencies, 2026-10-06
+
+PP-OCRv3 Chinese text detection FP32 model:
+OpenCV Zoo revision 25f423d0e04c31a17254620e58febd7386da523b
+https://github.com/opencv/opencv_zoo/tree/25f423d0e04c31a17254620e58febd7386da523b/models/text_detection_ppocr
+Copyright (c) 2016 PaddlePaddle Authors. Apache License 2.0.
+The original license is embedded as PP-OCR-LICENSE.txt.
+No recognition model or dictionary is included.
+
+OpenCvSharp5 and OpenCvSharp5.runtime.win 5.0.0.20261003:
+https://github.com/shimat/opencvsharp/tree/d8fc8914e09b43fe6e2ec71c1e376aef5188acf1
+Copyright 2008-2026 shimat. Apache License 2.0.
+The original license is embedded as OpenCvSharp-LICENSE.txt.
+
+OpenCV 5.0.0: https://github.com/opencv/opencv/tree/5.0.0
+Apache License 2.0, embedded as OpenCV-LICENSE.txt.
+The separately distributed FFmpeg videoio plugin is not used or bundled.
+This application invokes only detection, image processing and geometric APIs.
+
+Full license text can be exported locally without connecting to the network:
+ScreenOCRTranslator.exe --licenses licenses.txt
+Model provenance and preprocessing are embedded in detector-metadata.json.

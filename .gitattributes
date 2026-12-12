@@ -67,3 +67,5 @@ Works/ScreenOCRTranslator-V3.3.3/** -text
 
 # Preserve the exact published website bytes used by published-manifest.json.
 Docs/WebsiteSource/published/** -text
+
+Works/ScreenOCRTranslator-V3.3.4/** -text
