@@ -4,7 +4,7 @@
 
 `published/` 保存現行的 HTML、CSS、JavaScript、字幕、流程圖及授權文字。來源 commit 與素材雜湊記錄於 `published-manifest.json`。
 
-首頁可直接下載 EXE、完整來源 ZIP，或開啟教學影片。下載頁保留版本、檔案大小及 SHA-256；完整來源包使用 GitHub Release 的具名附件，與 GitHub 自動產生的 Source code ZIP 不同。
+首頁可直接下載 EXE、完整來源 ZIP，或在相鄰入口選擇圖文教學與教學影片。圖文教學有獨立目錄、分章步驟、可放大的截圖及完整手冊。版本集中在版本歷程，下載資訊保留檔案大小及 SHA-256；完整來源包使用 GitHub Release 的具名附件，與 GitHub 自動產生的 Source code ZIP 不同。
 
 ## 取得現行頁面
 
@@ -18,7 +18,7 @@ python build_site.py --published --output C:\ScreenOCR-Website-Current
 
 ## 補上教學圖片與影片
 
-這個來源目錄不包含原始測試影片、私人 Log、憑證、截圖及大型影片。網站已公開的22張教學圖片、1張貼圖預覽與1部成片另列在 `published-manifest.json`，包含相對路徑、公開網址、大小及 SHA-256。
+這個來源目錄不包含原始測試影片、私人 Log、憑證及大型媒體。公開教學圖片、貼圖預覽及成片另列在 `published-manifest.json`，包含相對路徑、公開網址、大小及 SHA-256。新增步驟截圖時更新清單即可，不需要在說明裡重複維護圖片數量。
 
 若已備妥網站的公開教學素材，使用另一個新的輸出資料夾：
 
