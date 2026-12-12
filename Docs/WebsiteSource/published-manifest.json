@@ -1,7 +1,7 @@
 {
   "site": "https://tools-creative-workshop.lzxpan.chatgpt.site",
-  "sites_source_commit": "3bad6285ed774540dfa4545b94b9e6d78829ff42",
-  "sites_version": 9,
+  "sites_source_commit": "c63bce8597a5e8d067040b4eb3d652fee9868119",
+  "sites_version": 10,
   "files": [
     {
       "path": "downloads/licenses/Clipper2-2.0.0-License.txt",
@@ -210,8 +210,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 13508,
-      "sha256": "7BB8B6FD7188DF81DF284711B57908C0E2A6B8DCA6DFB9F9654422987D870789"
+      "bytes": 14093,
+      "sha256": "0A84A6BB9BDFB11A9779F57DB3C43DD295EB91B1678CF21BA569CA68E80F6965"
     },
     {
       "path": "screenocrtranslator/assets/favicon.svg",
@@ -222,6 +222,11 @@
       "path": "screenocrtranslator/assets/operation-flow.svg",
       "bytes": 2288,
       "sha256": "12B1CD71BD362C6FA7D0AE553E9D138E009DCDB558F5F25A025D127C29CDE762"
+    },
+    {
+      "path": "screenocrtranslator/css/download-counter.css",
+      "bytes": 507,
+      "sha256": "678C4765203088B85F74AA95F87EF49A24FD54816D4235929E4D8A67D6844851"
     },
     {
       "path": "screenocrtranslator/css/guide.css",
@@ -242,6 +247,11 @@
       "path": "screenocrtranslator/index.html",
       "bytes": 5891,
       "sha256": "24DAF50DC3B3327F19348877C509FC1A904D2D28420F5E4AC31E8C935E0FF82D"
+    },
+    {
+      "path": "screenocrtranslator/js/download-counter.js",
+      "bytes": 3721,
+      "sha256": "E7A8E52D9E807F0869C02B4BD86E11D0FDBD317A4182281545766899AF6B4E6E"
     },
     {
       "path": "screenocrtranslator/js/search-data.js",
@@ -280,8 +290,8 @@
     },
     {
       "path": "screenocrtranslator/tutorials/downloads.html",
-      "bytes": 6164,
-      "sha256": "BAF840F8505862CCEBEE47658F45FE4EACECF5C9559BF915A83D3730CE038B16"
+      "bytes": 6697,
+      "sha256": "BFD8ED370659DAF72A9BD1F0A27AD47CEDB0B31D788A7CACE8BD755EBA7E7AD2"
     },
     {
       "path": "screenocrtranslator/tutorials/faq.html",
