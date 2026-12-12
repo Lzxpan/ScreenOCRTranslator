@@ -4,7 +4,7 @@
 
 **[下載 Windows EXE](https://github.com/Lzxpan/ScreenOCRTranslator/releases/download/v3.3.4/ScreenOCRTranslator-V3.3.4.exe)** · **[下載完整來源 ZIP](https://github.com/Lzxpan/ScreenOCRTranslator/releases/download/v3.3.4/ScreenOCRTranslator-V3.3.4-source.zip)** · **[觀看教學影片](https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/video)**
 
-[完整操作教學](https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/) · [版本歷程](https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/tutorials/downloads#version-history)
+[圖文教學](https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/guide) · [教學首頁](https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/) · [版本歷程](https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/tutorials/downloads#version-history)
 
 Windows 64 位元單檔程式，下載後直接啟動。請自行設定翻譯服務與 API Key。程式不設每日請求上限，實際額度及費用依供應商帳戶為準。
 
