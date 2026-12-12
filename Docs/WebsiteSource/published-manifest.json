@@ -1,7 +1,7 @@
 {
   "site": "https://tools-creative-workshop.lzxpan.chatgpt.site",
-  "sites_source_commit": "a7e2167d2fbddd2e7a4a096191784675cd1025ec",
-  "sites_version": 7,
+  "sites_source_commit": "b2d18eae2e111793fdbdb6ac8ce43dd620b0c231",
+  "sites_version": 8,
   "files": [
     {
       "path": "downloads/licenses/Clipper2-2.0.0-clipper2.nuspec",
@@ -210,8 +210,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 13448,
-      "sha256": "3206DBF471FC14D008F311CB66BC2D456C89FDAA986F9FFBA9522643738E7B75"
+      "bytes": 13419,
+      "sha256": "3588981FB2EDE48FE6CE5F2C1445A589363C05F79FAE4ABF968224E94FAC187B"
     },
     {
       "path": "screenocrtranslator/assets/favicon.svg",
