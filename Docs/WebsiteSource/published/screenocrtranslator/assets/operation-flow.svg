@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="670" viewBox="0 0 960 670" role="img" aria-labelledby="title desc">
+<title id="title">依操作方式閱讀譯文</title>
+<desc id="desc">全手動拖曳框選經擷取與快取或API翻譯後，使用原位或既有顯示選項。遊戲記憶區域經自動或人工擷取與快取或API後，在Reader閱讀譯文。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#d7ef70" stroke-width="1.5"/></marker></defs>
+<rect width="960" height="670" rx="16" fill="#171a17"/>
+<style>text{font-family:"Microsoft JhengHei",system-ui,sans-serif;fill:#f4f6ed;font-size:24px;text-anchor:middle}.heading{font-size:30px;font-weight:bold;fill:#d7ef70}.note{font-size:21px;fill:#c6ccbe}.box{fill:#22271e;stroke:#707b5c;stroke-width:1.5}.arrow{stroke:#d7ef70;stroke-width:2;fill:none;marker-end:url(#arrow)}</style>
+<text class="heading" x="480" y="48">共用翻譯，依操作入口顯示</text>
+<g class="box"><rect x="45" y="88" width="410" height="64" rx="8"/><rect x="505" y="88" width="410" height="64" rx="8"/><rect x="45" y="218" width="410" height="64" rx="8"/><rect x="505" y="218" width="410" height="64" rx="8"/><rect x="45" y="348" width="410" height="64" rx="8"/><rect x="505" y="348" width="410" height="64" rx="8"/><rect x="45" y="478" width="410" height="64" rx="8"/><rect x="505" y="478" width="410" height="64" rx="8"/></g>
+<text x="250" y="128">全手動拖曳框選</text><text x="710" y="128">遊戲記憶區域</text>
+<text x="250" y="258">擷取指定畫面</text><text x="710" y="258">自動或人工取得畫面</text>
+<text x="250" y="388">查快取，必要時送 API</text><text x="710" y="388">查快取，必要時送 API</text>
+<text x="250" y="518">原位或既有顯示選項</text><text x="710" y="518">Reader 閱讀譯文</text>
+<g class="arrow"><path d="M250 158V210"/><path d="M710 158V210"/><path d="M250 288V340"/><path d="M710 288V340"/><path d="M250 418V470"/><path d="M710 418V470"/></g>
+<text class="note" x="480" y="596">全手動在文章與遊戲中，都保留原位翻譯。</text>
+<text class="note" x="480" y="633">遊戲自動與半自動使用 Reader；快速訊息可人工補救。</text>
+</svg>

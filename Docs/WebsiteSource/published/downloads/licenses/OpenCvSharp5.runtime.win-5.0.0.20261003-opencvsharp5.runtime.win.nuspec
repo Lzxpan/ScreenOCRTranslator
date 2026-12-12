@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>OpenCvSharp5.runtime.win</id>
+    <version>5.0.0.20261003</version>
+    <title>OpenCvSharp5 native bindings for Windows x64</title>
+    <authors>shimat</authors>
+    <license type="expression">Apache-2.0</license>
+    <licenseUrl>https://licenses.nuget.org/Apache-2.0</licenseUrl>
+    <icon>opencvsharp.png</icon>
+    <readme>README.runtime.md</readme>
+    <projectUrl>https://github.com/shimat/opencvsharp</projectUrl>
+    <description>Internal implementation package for OpenCvSharp to work on Windows.</description>
+    <copyright>Copyright 2008-2026</copyright>
+    <tags>Image Processing OpenCV Wrapper FFI opencvsharp windows</tags>
+    <repository type="git" url="https://github.com/shimat/opencvsharp.git" commit="d8fc8914e09b43fe6e2ec71c1e376aef5188acf1" />
+    <dependencies>
+      <group targetFramework="net8.0" />
+      <group targetFramework=".NETStandard2.0" />
+      <group targetFramework=".NETStandard2.1" />
+    </dependencies>
+  </metadata>
+</package>

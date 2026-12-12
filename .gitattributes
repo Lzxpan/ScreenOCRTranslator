@@ -64,3 +64,6 @@
 
 # V3.3.3 exact accepted source bytes; retain readable textual diffs.
 Works/ScreenOCRTranslator-V3.3.3/** -text
+
+# Preserve the exact published website bytes used by published-manifest.json.
+Docs/WebsiteSource/published/** -text

@@ -1,13 +1,45 @@
 from pathlib import Path
-import html, json, re, shutil, argparse
+import html, json, re, shutil, argparse, hashlib, sys
 from content import CHAPTERS, VIDEO
 
 parser=argparse.ArgumentParser(description='Build the static V3.3.3 tutorial without a web framework')
 parser.add_argument('--output',type=Path,default=Path(r'C:\ScreenOCRTranslator\Works\交付版本\ScreenOCRTranslator-V3.3.3-正式交付-20261211'))
 parser.add_argument('--personal-home',type=Path,default=Path(__file__).with_name('personal-home.html'))
 parser.add_argument('--source-only',action='store_true',help='Explicit preview with no private images, video or binary downloads')
+parser.add_argument('--published',action='store_true',help='Copy the current published pages without regenerating earlier templates')
+parser.add_argument('--media-source',type=Path,help='Optional directory containing the published tutorial media at their original relative paths')
 args=parser.parse_args();OUT=args.output
 SITE=OUT/'Website'; HUB=SITE/'screenocrtranslator'; PAGES=HUB/'tutorials'
+if args.media_source and not args.published:
+    parser.error('--media-source requires --published')
+if args.published:
+    # 2026-12-12 Steve Peng：舊產生器會還原本機下載入口；現役頁面依發布清單複製，舊模式保留。
+    if args.source_only or '--output' not in sys.argv:
+        parser.error('--published requires an explicit --output and cannot be combined with --source-only')
+    if SITE.exists() and any(SITE.iterdir()):
+        parser.error('Choose a new or empty output Website directory')
+    base=Path(__file__).resolve().parent
+    manifest=json.loads((base/'published-manifest.json').read_text(encoding='utf-8'))
+    groups=[(base/'published',manifest['files'])]
+    if args.media_source:
+        groups.append((args.media_source.resolve(),manifest['media']))
+    copies=[]
+    for source,items in groups:
+        for item in items:
+            relative=Path(item['path'])
+            candidate=(source/relative).resolve()
+            target=(SITE/relative).resolve()
+            if relative.is_absolute() or '..' in relative.parts or not candidate.is_relative_to(source.resolve()) or not target.is_relative_to(SITE.resolve()):
+                raise ValueError('Invalid manifest path')
+            data=candidate.read_bytes()
+            if len(data)!=item['bytes'] or hashlib.sha256(data).hexdigest().upper()!=item['sha256']:
+                raise ValueError('File checksum mismatch: '+item['path'])
+            copies.append((candidate,target))
+    for source,target in copies:
+        target.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copy2(source,target)
+    print(json.dumps(dict(mode='published',files=len(copies),media_included=bool(args.media_source),root=str(SITE)),ensure_ascii=False))
+    raise SystemExit(0)
 ORIGINAL=args.personal_home
 for p in [PAGES,HUB/'assets',HUB/'css',HUB/'js',HUB/'videos',SITE/'downloads',OUT/'Docs',OUT/'Video',OUT/'TutorialAssets']:
     p.mkdir(parents=True,exist_ok=True)
