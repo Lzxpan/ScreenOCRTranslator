@@ -1,7 +1,7 @@
 {
   "site": "https://tools-creative-workshop.lzxpan.chatgpt.site",
-  "sites_source_commit": "45b3ec18016569d7f528f439d60452c3349bc921",
-  "sites_version": 5,
+  "sites_source_commit": "4febfd4fa2db3fd438aa17d4e2bdf821a8c6d367",
+  "sites_version": 6,
   "files": [
     {
       "path": "downloads/licenses/Clipper2-2.0.0-clipper2.nuspec",
@@ -210,8 +210,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 12391,
-      "sha256": "5DE4E56C644393B0DA498E1A980E5FDF99ECCC7D93542630419ACCD346A79888"
+      "bytes": 13457,
+      "sha256": "97475F470BFB5F3A98CF20F9469D867E2FAE30F585BC30CE3FF350CC33ABD859"
     },
     {
       "path": "screenocrtranslator/assets/favicon.svg",
@@ -467,6 +467,12 @@
       "bytes": 25412878,
       "sha256": "20400D5AF59D611FD4F269E6AAB6072D14B6D6425666C615B48A834EE7368B71",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/videos/tutorial.mp4"
+    },
+    {
+      "path": "assets/line-37011594.png",
+      "bytes": 25529,
+      "sha256": "7D9A8A2F8D7C354A090AE9637BFE120FA737A8EA4E75EA144389191D8138B31F",
+      "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/assets/line-37011594.png"
     }
   ]
 }
