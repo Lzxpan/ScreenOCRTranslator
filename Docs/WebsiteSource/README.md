@@ -33,6 +33,16 @@ python check_preview.py C:\ScreenOCR-Website-Full\Website
 
 ## 修改與發布
 
+首頁與下載頁分開顯示程式、完整來源 ZIP 的下載次數。數字取自 GitHub 公開統計，對應兩個下載按鈕目前連結的檔案，包含直接從 GitHub 下載的次數；不合計舊版，也不代表不同使用者人數。重複下載會累計，瀏覽或重新整理網頁不會加一。
+
+瀏覽器暫存統計五分鐘；讀取失敗時顯示「暫時無法讀取」，下載按鈕仍可使用。不需 API Key，也不傳送使用者身分資料。變更下載檔案連結後，程式會讀取對應檔案的統計。
+
+修改計數程式後，在這個資料夾執行：
+
+```powershell
+node test_download_counter.cjs published/screenocrtranslator/js/download-counter.js
+```
+
 修改現役網站時以 `published/` 為準，並更新清單中受影響檔案的大小與 SHA-256。發布前檢查首頁入口、下載頁、影片、相對連結，以及桌面與手機版面。
 
 `content.py`、`personal-home.html`、`static/` 及產生器的原有模式保留較早的教學產生方式；它們不代表目前線上內容。不要用舊模式的輸出覆蓋現役網站。
