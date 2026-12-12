@@ -1,7 +1,7 @@
 {
   "site": "https://tools-creative-workshop.lzxpan.chatgpt.site",
-  "sites_source_commit": "4febfd4fa2db3fd438aa17d4e2bdf821a8c6d367",
-  "sites_version": 6,
+  "sites_source_commit": "a7e2167d2fbddd2e7a4a096191784675cd1025ec",
+  "sites_version": 7,
   "files": [
     {
       "path": "downloads/licenses/Clipper2-2.0.0-clipper2.nuspec",
@@ -205,13 +205,13 @@
     },
     {
       "path": "downloads/third-party-notices.html",
-      "bytes": 4791,
-      "sha256": "49F9E01B33769C4E08FA9AA133DB81ECE234D2DA3DAA7DB7ADB1957C18ECEB8C"
+      "bytes": 4781,
+      "sha256": "620E9B052D1E433CA0DA3D1F506FB959E0DAAA3B8A3FF8A8095E7467E9425AAA"
     },
     {
       "path": "index.html",
-      "bytes": 13457,
-      "sha256": "97475F470BFB5F3A98CF20F9469D867E2FAE30F585BC30CE3FF350CC33ABD859"
+      "bytes": 13448,
+      "sha256": "3206DBF471FC14D008F311CB66BC2D456C89FDAA986F9FFBA9522643738E7B75"
     },
     {
       "path": "screenocrtranslator/assets/favicon.svg",
@@ -230,8 +230,8 @@
     },
     {
       "path": "screenocrtranslator/index.html",
-      "bytes": 6941,
-      "sha256": "580B0890CC276EBDF0FCE88EB2174F66E19AE7AA39DDDA2FB76B963EF070D852"
+      "bytes": 6802,
+      "sha256": "89E5426183021C3F38693E1C703F1E321DF8CD34E2CC976604D86A6A9B39E4F4"
     },
     {
       "path": "screenocrtranslator/js/search-data.js",
@@ -245,227 +245,227 @@
     },
     {
       "path": "screenocrtranslator/manual.html",
-      "bytes": 25563,
-      "sha256": "92425E14864DA0452A318F68ED1D39C9FCB60B6825CA9516542E0F1E00C0FB25"
+      "bytes": 23510,
+      "sha256": "C97F6538FFC0ACF1F0010D4FF9EE2EA2656EE4894BFFDE4D2B68FB7F0B2EBA93"
     },
     {
       "path": "screenocrtranslator/transcript.html",
-      "bytes": 11155,
-      "sha256": "71769BDE815FA91E4D83974E2448EBA4ECAD039F1B39C896DC7F7785330B8814"
+      "bytes": 11152,
+      "sha256": "D3C983887F64839115F35C1596753CA1CA6C5B90B819EB0951399B533360FAED"
     },
     {
       "path": "screenocrtranslator/tutorials/automatic.html",
-      "bytes": 5370,
-      "sha256": "CA8F5589D04026562BEE9979F129E730E0CAB641E98A3A5C8DCC4024051CFE35"
+      "bytes": 5159,
+      "sha256": "20D087913E65820B81A2D918673EC1A1520A5D674FBBBE2C182BE2AA69F91440"
     },
     {
       "path": "screenocrtranslator/tutorials/cache-history.html",
-      "bytes": 5338,
-      "sha256": "0FAF98A2CCE200859ABA035ABE897D6E05B94C18C8B55EDC8E47A1363AA552AD"
+      "bytes": 5139,
+      "sha256": "F24364BB7C60AE0D518198F0DD185DD22A13814772B46CF632F5F0AF1E10E1EB"
     },
     {
       "path": "screenocrtranslator/tutorials/controller.html",
-      "bytes": 4961,
-      "sha256": "9FE369564CEDCD52DE1CF7D8F21DE1ECA30DC98AD055DDE67B5E19F80C21A491"
+      "bytes": 4826,
+      "sha256": "2E7572F3D77CEF4A2FCD2D4D7AF15532AD4067C412AE04D15B76327C92F2268C"
     },
     {
       "path": "screenocrtranslator/tutorials/downloads.html",
-      "bytes": 7553,
-      "sha256": "0C5BF023F57F2A9433E51F6119068DEA2672E0B0A4D14486E0E4CAF8889B27C0"
+      "bytes": 6089,
+      "sha256": "10A487500A1F141544EAD461C505E1B3011A3C1C9AC24495F2B0B49E16517892"
     },
     {
       "path": "screenocrtranslator/tutorials/faq.html",
-      "bytes": 5876,
-      "sha256": "A55704423C918D316469365AD86CCAB4EBE2756E2452DA810D6F68CF5837E01C"
+      "bytes": 5744,
+      "sha256": "B882133B3E00835AAB63CF11FD52A2469D4BE2DF229BD2BAB9D017119815DB17"
     },
     {
       "path": "screenocrtranslator/tutorials/games.html",
-      "bytes": 4770,
-      "sha256": "8089B65D6C7A393B80F0A160D58107F2FA3CCA7747CC1DC88D3455EE8602BEC5"
+      "bytes": 4638,
+      "sha256": "A99CE0FD97FF3AFDD8E82C85C67226136B1B462FDA83C56A76DC995DD6A53D8B"
     },
     {
       "path": "screenocrtranslator/tutorials/glossary.html",
-      "bytes": 5454,
-      "sha256": "D83922C9F193D39CAF53ED43CD34930CB61E4C0E420E5470B8235026661BDF11"
+      "bytes": 5255,
+      "sha256": "FCCBE10331C40F02D0F0B263B1C0F59B8AF1379FA45DAD4445C9848F73B68188"
     },
     {
       "path": "screenocrtranslator/tutorials/llm.html",
-      "bytes": 4972,
-      "sha256": "945F8A2D88DB5A754C92CA1BB50F8A50B279927E6C13F4810525D53866463ACC"
+      "bytes": 4826,
+      "sha256": "A60FAB6432E749E731613BF2797E7BD53A2C8D73AF650FA03E2BF2A512DDF474"
     },
     {
       "path": "screenocrtranslator/tutorials/manual.html",
-      "bytes": 5245,
-      "sha256": "59EE47142B641DCA5769A933A6AC4EBAC1812C330A3745934C4A1D9755437C21"
+      "bytes": 5037,
+      "sha256": "F6142AAE97AFAD67A8807469FA25712B178B2A805227C15D7AB1C64228A9A010"
     },
     {
       "path": "screenocrtranslator/tutorials/quick-start.html",
-      "bytes": 4891,
-      "sha256": "B98C2887E163C182DB226871E477398E6C580FE5341C7FE8E2381691B65E756A"
+      "bytes": 4755,
+      "sha256": "B49D89FA25B55A8EA1D881DCD048BE2CBF8BEF9570AE37D9A8F49BABF09DA88E"
     },
     {
       "path": "screenocrtranslator/tutorials/reader.html",
-      "bytes": 4886,
-      "sha256": "688F70002424F5230D1E14D96C26505666265006332F4FD81EF667FF72C9E712"
+      "bytes": 4748,
+      "sha256": "6DE0FB400753D4770BFC44735F0CFFC4CDE7E0505EA4B0F478BEB520E8322274"
     },
     {
       "path": "screenocrtranslator/tutorials/regions.html",
-      "bytes": 5569,
-      "sha256": "D1695E278FA68C15050EFAC4DDB39FBD84DB60D5AF06F50A5134C8966FA09B0C"
+      "bytes": 5298,
+      "sha256": "60BEBAE516A78D88A8834DCCDCCF5801AA7F32F5DFB9B75A47ECE0607E308E5F"
     },
     {
       "path": "screenocrtranslator/video.html",
-      "bytes": 5391,
-      "sha256": "D0DAAD5A79C283433FABCB258B7958AEDB8EA477ABAB3EA836685B4317D763A5"
+      "bytes": 5343,
+      "sha256": "24862F9F6B3DA7612C0DDFBA2BA1855718F05E43D3BC974AD2D9A691D14C18D9"
     },
     {
       "path": "screenocrtranslator/videos/tutorial.srt",
-      "bytes": 7976,
-      "sha256": "5C453ADB07FD40D3E511452D584C74C7F59CC3887C3787081EE9F2079282A67D"
+      "bytes": 8029,
+      "sha256": "C156CCACBE4C9A80ECA6210D12AF1A274AE76AF40696ADF50E046C7B799EE7ED"
     },
     {
       "path": "screenocrtranslator/videos/tutorial.vtt",
-      "bytes": 7986,
-      "sha256": "A495EF07FB8827B969C3F46B330700E6ECF33D3B8FEC3C1350577C915D859DFF"
+      "bytes": 8039,
+      "sha256": "775C9C2ED36583CA1362D72F90A414DE712C0EAB06CD2F4E6A32B6260D6FF026"
     }
   ],
   "media": [
     {
       "path": "screenocrtranslator/assets/auto-dialogue.png",
-      "bytes": 2112588,
-      "sha256": "4C46CB3C01E25C48ED3BDAF7B50FAC5C5B5FD4C899162A1BDF100F591D52D0FB",
+      "bytes": 2111558,
+      "sha256": "1EBCEEBB3FDF61802A8B2A53D01BBB9B2BA8A0344B2B739E0943C763CAEB5AD4",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/auto-dialogue.png"
     },
     {
       "path": "screenocrtranslator/assets/battle-reader.png",
-      "bytes": 1976759,
-      "sha256": "E1EBFCBED627E6E7C49153D3BCA112F35BE96E38192A386211BFF37F6C56616E",
+      "bytes": 1975687,
+      "sha256": "9DF53897D4B2863CFCEDC59C525E215D863720183E060E4CCAC3B14A7792C3C3",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/battle-reader.png"
     },
     {
       "path": "screenocrtranslator/assets/chinese-preview.png",
-      "bytes": 37100,
-      "sha256": "300BECEB0C44CA0FCDEA7DCCFD9E2BA3D9A010AA93EE65EB0DC3D5E6E3C8FB12",
+      "bytes": 35884,
+      "sha256": "D1C589F60632BC361D8406F804648EA25E8DBAB7DA243EFBFAC172678F6F6F37",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/chinese-preview.png"
     },
     {
       "path": "screenocrtranslator/assets/chinese-result.png",
-      "bytes": 40110,
-      "sha256": "4C1DCC972DBFA9B00CF76DF18168E3E4BC4A0FCC64E280F4932F49FE5B882C8D",
+      "bytes": 39040,
+      "sha256": "0508732498ED6ECDBA775477A9C856C2180A90A6570A6C0AAE06F5FBFB5239DA",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/chinese-result.png"
     },
     {
       "path": "screenocrtranslator/assets/controller-settings.png",
-      "bytes": 58818,
-      "sha256": "775981FF40CA2A09EA05C7DFEA26AC201679EEFC841E78FE13DA256BFF2D5EA5",
+      "bytes": 204049,
+      "sha256": "D55139C6651CBB1785630668CE98874B88DF20C94FD64E2FE139E2A19E94D3AE",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/controller-settings.png"
     },
     {
       "path": "screenocrtranslator/assets/delete-confirm.png",
-      "bytes": 17068,
-      "sha256": "93FFEA3CBB63880655E0F552E712D806366C376C724E85AE3751C66BB43513F5",
+      "bytes": 15997,
+      "sha256": "64AC5768102BB808A08459374D3ADC19F4243A89ACBBA9CA7342CA5417C8577B",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/delete-confirm.png"
     },
     {
       "path": "screenocrtranslator/assets/game-management.png",
-      "bytes": 54590,
-      "sha256": "3BDAB99BCB12049849D51DD9FC0D12C5223E4F503CF37DF0646E1889D600A607",
+      "bytes": 184274,
+      "sha256": "018AC826F22FCA61FCDA081C0C919C771CD3BC11046A91117D03E66941FAAB0B",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/game-management.png"
     },
     {
       "path": "screenocrtranslator/assets/hero-game-reader.png",
-      "bytes": 2115810,
-      "sha256": "2115AF15232BACCD787F83BC7ED33BFD7A02EC2C064C0044B972484982A3DBD6",
+      "bytes": 2114406,
+      "sha256": "C65E5F9C4F70BF96DE1414D4189653490F39046F3B778212F4017546ED42F589",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/hero-game-reader.png"
     },
     {
       "path": "screenocrtranslator/assets/llm-settings.png",
-      "bytes": 65190,
-      "sha256": "2D40E3BB16AB4365C65511085AD440CFA4A9E2F4458629E478AF71897375F1DF",
+      "bytes": 224887,
+      "sha256": "D9004AEE983EE9EDED5AA912D61C9CBC774ECBEE3EAB1C14618CFD33AD8F108C",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/llm-settings.png"
     },
     {
       "path": "screenocrtranslator/assets/manual-inplace.png",
-      "bytes": 25303,
-      "sha256": "64DC30E6973DBCF784EBC4775431F1938FFA878ACEDF069490FF3878EEA7E8AB",
+      "bytes": 24452,
+      "sha256": "63CE4A4B957648A3A7618C026A43097180FA0CACD8504388DD90C456C7C3B8DD",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/manual-inplace.png"
     },
     {
       "path": "screenocrtranslator/assets/manual-settings.png",
-      "bytes": 35362,
-      "sha256": "B69C8D9F6ECD9F77693D4864D9863DB6521ECFCEF36AD289A8A4D9174A05C580",
+      "bytes": 118695,
+      "sha256": "2491B7952F284B14F96C108707129A5D301CB4A784232A0CD149F87CB2D5FAEF",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/manual-settings.png"
     },
     {
       "path": "screenocrtranslator/assets/new-game.png",
-      "bytes": 14429,
-      "sha256": "30157F73C37158CD4A34B72A056BC27FD8525801498E83B147A07BAEEDF65A75",
+      "bytes": 13367,
+      "sha256": "357693B29000C35B4E49AB1D4C608917AA877EE4ACA9BB35EA47C9A03A120729",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/new-game.png"
     },
     {
       "path": "screenocrtranslator/assets/operation-settings.png",
-      "bytes": 58844,
-      "sha256": "B2931ED74734134629F9BE67E38C9244807ACBFA7EA5249A96EDEC4B35A37098",
+      "bytes": 204580,
+      "sha256": "62A2569C66290D778A6B0BAA42A9B2F85A0170FA398F555FC71D448DAFF00E88",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/operation-settings.png"
     },
     {
       "path": "screenocrtranslator/assets/processing-log.png",
-      "bytes": 74782,
-      "sha256": "D775E8DBC01ED8F55A0A95CC201892E1F8A29974C6634EAC36F905FAAFCEA685",
+      "bytes": 121198,
+      "sha256": "9D2D960E4064273B966E14CC39EFD53377160D817D0A710BFA6C61875B0A6D26",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/processing-log.png"
     },
     {
       "path": "screenocrtranslator/assets/reader-current.png",
-      "bytes": 41416,
-      "sha256": "DEB35E36C458DE664C2F925193CB684D15182DF00671BA909274B0F36CED5D12",
+      "bytes": 40349,
+      "sha256": "99B8EA4D00A1ABE46B0127B1942412B6662CAB17F5C5FCA90F7B97012E4B464B",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/reader-current.png"
     },
     {
       "path": "screenocrtranslator/assets/reader-history.png",
-      "bytes": 44421,
-      "sha256": "F77AFD1FEA18E72DB9919BFC02D92AB0DBED210D2907982637C8CA3B2A83EF30",
+      "bytes": 43348,
+      "sha256": "B33E9A32BB9D34E435C9BDDA0FC8B9346930113BF7B2674E07509E487939F888",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/reader-history.png"
     },
     {
       "path": "screenocrtranslator/assets/region-guide.png",
-      "bytes": 1422867,
-      "sha256": "8B645058C5BB60E9569BC17975EA1FD461599329E02A7D220B15BF4D73BEFFD0",
+      "bytes": 1421928,
+      "sha256": "6E73688027FF818401E9302957E11F76F1E6AF13EC76646A57AC565EC9D39360",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/region-guide.png"
     },
     {
       "path": "screenocrtranslator/assets/region-selection.png",
-      "bytes": 16797,
-      "sha256": "8ED39C3DF34B0DF9DE90899BEE3F5818478C9F3D1E1F67F048B5E1334EC6014C",
+      "bytes": 15679,
+      "sha256": "D043608C402C2E6BEC3AC12B920F874C2E4A61E367D4270EA8FEC952B0482438",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/region-selection.png"
     },
     {
       "path": "screenocrtranslator/assets/rename-game.png",
-      "bytes": 14949,
-      "sha256": "1FCA96D0C283E5EC85EABD09C79971F85D4D0C7BA9B7550B3C127EF8B3656A98",
+      "bytes": 13828,
+      "sha256": "AD5F70DE08CBA37C09A3EFA8AE7B9331B4089EC1146BED10A77AB87ECD4B3D08",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/rename-game.png"
     },
     {
       "path": "screenocrtranslator/assets/version-main.png",
-      "bytes": 54316,
-      "sha256": "45B3448C41890C4019ADEF86F417B9B61B71DE213F52D58B956F7E5FE42E9980",
+      "bytes": 182528,
+      "sha256": "40409344ECA71F70D0C4132C12885A2DF1C1B0C6439E7853C43EC44318F380AF",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/version-main.png"
     },
     {
       "path": "screenocrtranslator/assets/video-cover.png",
-      "bytes": 2112862,
-      "sha256": "FDC9CBBB4DE229AB5D34CAB4C4225235B37BF83F103AAB59029A59F59BC2FD93",
+      "bytes": 2111487,
+      "sha256": "E7A974D7B969E71168CA7EBA8D1FD408783E67C28517B6E95932228D14B2B7D5",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/video-cover.png"
     },
     {
       "path": "screenocrtranslator/assets/xxx-template.png",
-      "bytes": 33329,
-      "sha256": "5A4B53ED6A22C4CAC98E2DDD56B36BD9AB0012EE1B3134EC6FE83014C972F735",
+      "bytes": 32546,
+      "sha256": "5A94E30CC32203D92D81A08338A8A3FAB7C600C1248C2DF5F96D68ACBE6AA4D4",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/assets/xxx-template.png"
     },
     {
       "path": "screenocrtranslator/videos/tutorial.mp4",
-      "bytes": 25412878,
-      "sha256": "20400D5AF59D611FD4F269E6AAB6072D14B6D6425666C615B48A834EE7368B71",
+      "bytes": 20456520,
+      "sha256": "AB5B2E213F8F6A0CDA59696EC578F7D64345B8CFFB31C8863DFC3C1F93734A80",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/videos/tutorial.mp4"
     },
     {

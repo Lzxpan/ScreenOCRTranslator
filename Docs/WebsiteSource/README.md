@@ -2,9 +2,9 @@
 
 [開啟網站](https://tools-creative-workshop.lzxpan.chatgpt.site/)
 
-`published/` 保存目前線上的 HTML、CSS、JavaScript、字幕、流程圖及授權文字。對應 Sites 第6版，來源 commit 為 `4febfd4fa2db3fd438aa17d4e2bdf821a8c6d367`。
+`published/` 保存現行的 HTML、CSS、JavaScript、字幕、流程圖及授權文字。來源 commit 與素材雜湊記錄於 `published-manifest.json`。
 
-首頁可直接下載 V3.3.3 EXE、完整來源 ZIP，或開啟教學影片。下載頁保留版本、檔案大小及 SHA-256；完整來源包使用 GitHub Release 的具名附件，與 GitHub 自動產生的 Source code ZIP 不同。
+首頁可直接下載 EXE、完整來源 ZIP，或開啟教學影片。下載頁保留版本、檔案大小及 SHA-256；完整來源包使用 GitHub Release 的具名附件，與 GitHub 自動產生的 Source code ZIP 不同。
 
 ## 取得現行頁面
 

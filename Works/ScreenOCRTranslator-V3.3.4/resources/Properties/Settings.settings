@@ -1,0 +1,63 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="ScreenOCRTranslator.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="EnableDiagnosticLog" Type="System.Boolean" Scope="User"><Value Profile="(Default)">True</Value></Setting>
+    <Setting Name="ProviderOrder" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="TargetLanguage" Type="System.String" Scope="User"><Value Profile="(Default)">zh-TW</Value></Setting>
+    <Setting Name="UpgradeRequired" Type="System.Boolean" Scope="User"><Value Profile="(Default)">True</Value></Setting>
+    <Setting Name="ShowTranslationHints" Type="System.Boolean" Scope="User"><Value Profile="(Default)">True</Value></Setting>
+    <Setting Name="PreferredProvider" Type="System.String" Scope="User"><Value Profile="(Default)">OpenAI</Value></Setting>
+    <Setting Name="ModelName_OpenAI" Type="System.String" Scope="User"><Value Profile="(Default)">gpt-4.1</Value></Setting>
+    <Setting Name="EnabledProviders" Type="System.String" Scope="User"><Value Profile="(Default)">OpenAI,Gemini,MistralPixtral,GroqLlama4,OpenRouter,OllamaCloud</Value></Setting>
+    <Setting Name="RepeatKeyboardKey" Type="System.String" Scope="User"><Value Profile="(Default)">f8</Value></Setting>
+    <Setting Name="OverlayPinned" Type="System.Boolean" Scope="User"><Value Profile="(Default)">False</Value></Setting>
+    <Setting Name="OverlayTextColor" Type="System.Int32" Scope="User"><Value Profile="(Default)">-16728065</Value></Setting>
+    <Setting Name="OverlayBackgroundColor" Type="System.Int32" Scope="User"><Value Profile="(Default)">-16777216</Value></Setting>
+    <Setting Name="OverlayOpacity" Type="System.Int32" Scope="User"><Value Profile="(Default)">85</Value></Setting>
+    <Setting Name="OverlayMaxFontSize" Type="System.Int32" Scope="User"><Value Profile="(Default)">128</Value></Setting>
+    <Setting Name="OverlayMinFontSize" Type="System.Int32" Scope="User"><Value Profile="(Default)">6</Value></Setting>
+    <Setting Name="GlossaryJson" Type="System.String" Scope="User"><Value Profile="(Default)" /></Setting>
+    <Setting Name="ModelCatalogJson" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="ApiKey_OpenRouter" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="ApiKey_OllamaCloud" Type="System.String" Scope="User"><Value Profile="(Default)" /></Setting>
+    <Setting Name="ModelName_OllamaCloud" Type="System.String" Scope="User"><Value Profile="(Default)">gemma4:31b</Value></Setting>
+    <Setting Name="OllamaModelsJson" Type="System.String" Scope="User"><Value Profile="(Default)" /></Setting>
+    <Setting Name="ModelName_OpenRouter" Type="System.String" Scope="User">
+      <Value Profile="(Default)">nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free</Value>
+    </Setting>
+    <Setting Name="ApiKey" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="ModelName" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="OverlaySeconds" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">5</Value>
+    </Setting>
+    <Setting Name="ApiKey_MistralPixtral" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="ModelName_MistralPixtral" Type="System.String" Scope="User">
+      <Value Profile="(Default)">ministral-8b-2512</Value>
+    </Setting>
+    <Setting Name="ApiKey_Llama4" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="ModelName_Llama4" Type="System.String" Scope="User">
+      <Value Profile="(Default)">qwen/qwen3.8-27b</Value>
+    </Setting>
+    <Setting Name="ActivationKeyboardKey" Type="System.String" Scope="User">
+      <Value Profile="(Default)">q</Value>
+    </Setting>
+    <Setting Name="ActivationMouseButton" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Left</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "MouseKeyHook-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/gmamaladze/globalmousekeyhook/master/LICENSE.txt",
+    "sha256": "9075D322870B055246FA8484E35A0B193ABB01DC9BC6B3C77A2F9A5C3BBE5986",
+    "status": "downloaded_official_license"
+  },
+  {
+    "file": "Tesseract-wrapper-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/charlesw/tesseract/master/LICENSE.txt",
+    "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30",
+    "status": "downloaded_official_license"
+  },
+  {
+    "file": "Tesseract-5-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tesseract/5.0.0/LICENSE",
+    "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30",
+    "status": "downloaded_official_license"
+  },
+  {
+    "file": "tessdata-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata/main/LICENSE",
+    "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30",
+    "status": "downloaded_official_license"
+  },
+  {
+    "file": "Leptonica-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/DanBloomberg/leptonica/master/leptonica-license.txt",
+    "sha256": "87829ABB5BBB00B55A107365DA89E9A33F86C4250169E5A1E5588505BE7D5806",
+    "status": "downloaded_official_license"
+  }
+]
