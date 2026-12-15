@@ -5,13 +5,13 @@
   font-display: swap;
 }
 #games { min-width: 0; }
-.fc-feature {
+#games .fc-feature {
   container-type: inline-size;
   border: 1px solid var(--line);
   border-radius: 4px;
   background: var(--panel);
 }
-.fc-cover {
+#games .fc-cover {
   position: relative;
   display: flex;
   flex-direction: column;
@@ -22,20 +22,20 @@
   background: linear-gradient(90deg,#f6e4c9 2%,#f6e4c9ed 34%,transparent 75%), url("art/jianghu.webp") center/cover;
   color: #211f17;
 }
-.fc-cover img {
+#games .fc-cover img {
   position: absolute;
   width: 53%;
   height: auto;
   right: 1.5%;
   bottom: -6%;
 }
-.fc-cover h3 { font: 400 9.4cqw/1.2 FangcunBrush,serif; }
-.fc-cover span { font: 600 3.1cqw/1.6 "Noto Serif CJK TC",serif; color: #853524; letter-spacing: .06em; }
-.fc-info { padding: 20px 24px 24px; }
-.fc-info p { margin: 0; color: var(--muted); }
-.fc-info .fc-tags { color: var(--purple); font-size: .875rem; margin-bottom: 6px; }
-.fc-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
-.fc-actions a {
+#games .fc-cover h3 { font: 400 9.4cqw/1.2 FangcunBrush,serif; }
+#games .fc-cover span { font: 600 3.1cqw/1.6 "Noto Serif CJK TC",serif; color: #853524; letter-spacing: .06em; }
+#games .fc-info { padding: 20px 24px 24px; }
+#games .fc-info p { margin: 0; color: var(--muted); }
+#games .fc-info .fc-tags { color: var(--purple); font-size: .875rem; margin-bottom: 6px; }
+#games .fc-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+#games .fc-actions a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -45,14 +45,14 @@
   padding: 7px 16px;
   border-radius: 4px;
 }
-.fc-actions a:first-child { background: var(--purple); color: var(--bg); font-weight: 650; }
-.fc-actions a:hover { border-color: var(--purple); }
+#games .fc-actions a:first-child { background: var(--purple); color: var(--bg); font-weight: 650; }
+#games .fc-actions a:hover { border-color: var(--purple); }
 @container (max-width: 410px) {
-  .fc-cover { aspect-ratio: 2.8; padding-left: 4%; }
-  .fc-cover img { bottom: -2%; }
-  .fc-cover span { font-size: 3.6cqw; letter-spacing: 0; }
-  .fc-info { padding: 16px; }
-  .fc-actions { gap: 8px; }
-  .fc-actions a { flex: 1 0 auto; padding-inline: 10px; }
-  .fc-actions a:first-child { flex-basis: 100%; }
+  #games .fc-cover { aspect-ratio: 2.8; padding-left: 4%; }
+  #games .fc-cover img { bottom: -2%; }
+  #games .fc-cover span { font-size: 3.6cqw; letter-spacing: 0; }
+  #games .fc-info { padding: 16px; }
+  #games .fc-actions { gap: 8px; }
+  #games .fc-actions a { flex: 1 0 auto; padding-inline: 10px; }
+  #games .fc-actions a:first-child { flex-basis: 100%; }
 }
