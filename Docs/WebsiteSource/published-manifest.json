@@ -209,9 +209,119 @@
       "sha256": "620E9B052D1E433CA0DA3D1F506FB959E0DAAA3B8A3FF8A8095E7467E9425AAA"
     },
     {
+      "path": "games/fangcun/art/MaShanZheng-OFL.txt",
+      "bytes": 4394,
+      "sha256": "37784825D863BAB31CDFF1F4BFABAE5B8D8E9913B91DB2064A6B803B2EDC92DB"
+    },
+    {
+      "path": "games/fangcun/art/a2-board.png",
+      "bytes": 53075,
+      "sha256": "88503B22C613AA236841E9CC41B6D4315B1905C16276238472A24254C3B99049"
+    },
+    {
+      "path": "games/fangcun/art/attack.png",
+      "bytes": 357756,
+      "sha256": "247D8AB553BF6923BB92547025A5A5B0FCEF078B2B135CD2AFE67079825F5F17"
+    },
+    {
+      "path": "games/fangcun/art/board.png",
+      "bytes": 132867,
+      "sha256": "08403D88CE0D58DB9274D61C8D9E828674561CF3DE42E0BD355744817F0AA995"
+    },
+    {
+      "path": "games/fangcun/art/brush.woff",
+      "bytes": 11400,
+      "sha256": "5A15C4E4962040C0639808517D24E4FE562219311FBC0D3B488BE5EC83EEE0FD"
+    },
+    {
+      "path": "games/fangcun/art/confirm.png",
+      "bytes": 72446,
+      "sha256": "552FFD6BA5AC015AD15D451F59CA1D49414DD190BA53BBC57D4C0BFDD5A83283"
+    },
+    {
+      "path": "games/fangcun/art/formation4.png",
+      "bytes": 521672,
+      "sha256": "270993B376C5B59159DE1257D401ADC52BF9809B7B29EF5A943567C8320DA77F"
+    },
+    {
+      "path": "games/fangcun/art/free-mode.png",
+      "bytes": 132294,
+      "sha256": "49DE3ECD8B905B175FF4110BAAE4F5C9F338C76F07812D590FDB3415E7623A59"
+    },
+    {
+      "path": "games/fangcun/art/general-idle.webp",
+      "bytes": 9096,
+      "sha256": "7E320A66D7421A1C56A65DB9C3CD5F32E029FBB51B0B3133EE197FD642B312E9"
+    },
+    {
+      "path": "games/fangcun/art/jianghu.webp",
+      "bytes": 366652,
+      "sha256": "E8274F48E2E65950CDAFED0D299EF1245F095C94F86EA526B8C2D0B23D4DFD92"
+    },
+    {
+      "path": "games/fangcun/art/journey.png",
+      "bytes": 231237,
+      "sha256": "7A91B0FB1A4C171D23252648EE9215198C961EDC4AB98837F975E157123503E5"
+    },
+    {
+      "path": "games/fangcun/art/library.png",
+      "bytes": 263220,
+      "sha256": "34E1665FFBB12E3C76E9299DDEA35ED6CA876652637BA9095AD1DA75DA76B14D"
+    },
+    {
+      "path": "games/fangcun/art/roster.webp",
+      "bytes": 459926,
+      "sha256": "2AD55BAB117CE5F1B9235AF309394D6B5B1F45B3B9599ECD087A4D64671BED12"
+    },
+    {
+      "path": "games/fangcun/art/round.png",
+      "bytes": 71470,
+      "sha256": "EC04656DE83F5D9E727F30766CD0D19EFF3C3FBC90492C16FA72C07FB0AD14D0"
+    },
+    {
+      "path": "games/fangcun/art/shield-idle.webp",
+      "bytes": 7306,
+      "sha256": "4B034A3CC07A638471323479002A06883D3FD760917BA345180AE05F27FB1F10"
+    },
+    {
+      "path": "games/fangcun/art/spear-idle.webp",
+      "bytes": 8724,
+      "sha256": "F1590B3B53062E92DDC1741BF7D09CC0AC73C372E7EF99E46C901850E1D63B02"
+    },
+    {
+      "path": "games/fangcun/gallery.js",
+      "bytes": 1718,
+      "sha256": "31FA6EFB074CACC743746E811FC36A1A64CC8DBB1D902B25E1016E48D580A229"
+    },
+    {
+      "path": "games/fangcun/game.css",
+      "bytes": 9500,
+      "sha256": "3C19D392846994F2E5B3BC79BFD54ECF06DF4DBDE135F2C38261E6697CD26078"
+    },
+    {
+      "path": "games/fangcun/guide.css",
+      "bytes": 6671,
+      "sha256": "CD68E5D67EA98005BA62D6869642FF5309E07BDE5755FD1950876A453C0A6D2F"
+    },
+    {
+      "path": "games/fangcun/guide.html",
+      "bytes": 19141,
+      "sha256": "0ECB3D9436D1B73529E8F357460A475E57120E5D5168FC74C188FC81EC8C739B"
+    },
+    {
+      "path": "games/fangcun/index.html",
+      "bytes": 6995,
+      "sha256": "D08FF2A00B8581B7E1B0A0344C7D84C435E66CACE5FB22A18E2D7CA78F82F269"
+    },
+    {
+      "path": "games/fangcun/workshop.css",
+      "bytes": 1847,
+      "sha256": "BCDA14A79B9E71B57D9B92F7A8371FA7166821B2E99BC2D8E6393FACD0348217"
+    },
+    {
       "path": "index.html",
-      "bytes": 14093,
-      "sha256": "0A84A6BB9BDFB11A9779F57DB3C43DD295EB91B1678CF21BA569CA68E80F6965"
+      "bytes": 15050,
+      "sha256": "C86C6AC36744EBA23748A6FA66BA25072932E374651798AFB9F23B0A72750AB6"
     },
     {
       "path": "screenocrtranslator/assets/favicon.svg",
@@ -638,5 +748,9 @@
       "sha256": "AB5B2E213F8F6A0CDA59696EC578F7D64345B8CFFB31C8863DFC3C1F93734A80",
       "url": "https://tools-creative-workshop.lzxpan.chatgpt.site/screenocrtranslator/videos/tutorial.mp4"
     }
+  ],
+  "pending_sites_changes": [
+    "index.html",
+    "games/fangcun/"
   ]
 }

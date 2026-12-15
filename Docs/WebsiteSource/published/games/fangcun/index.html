@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>方寸兵略｜7×7 回合制策略棋戰 · 工具與創作工作室</title>
+  <meta name="description" content="帶領虎將、熊貓盾兵與赤狐槍兵，試試接氣、夾擊和暗選技能。挑戰江湖九關、四級電腦或邀請朋友線上對弈，手機和電腦都能直接玩。">
+  <meta name="theme-color" content="#15251f">
+  <link rel="icon" href="art/general-idle.webp">
+  <link rel="preload" as="font" href="art/brush.woff" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="game.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳到遊戲介紹</a>
+  <header class="mast">
+    <div class="wrap">
+      <a class="brand" href="../../index.html#games"><span aria-hidden="true">W</span>工具與創作工作室</a>
+      <nav aria-label="方寸兵略">
+        <a href="index.html" aria-current="page">遊戲介紹</a>
+        <a href="guide.html">玩法教學</a>
+        <a class="launch" href="https://lzxpan.github.io/small-board-strategy/">立即遊玩 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="kicker">7 × 7　回合制策略棋戰</p>
+          <h1>方寸兵略<span class="seal" aria-hidden="true">江湖</span></h1>
+          <p class="motto">一方棋盤，兩軍交鋒。</p>
+          <p class="pitch">守住最後一口氣，或趁敵軍露出破綻發動突刺。<br>勝負，往往只差一個落點。</p>
+          <div class="actions">
+            <a class="button primary" href="https://lzxpan.github.io/small-board-strategy/"><span class="play" aria-hidden="true"></span>立即遊玩</a>
+            <a class="button" href="guide.html#start">第一局怎麼下 <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="note">免安裝　·　手機與電腦瀏覽器皆可遊玩</p>
+        </div>
+        <img class="roster" src="art/roster.webp" width="1536" height="1024" fetchpriority="high" alt="虎將手持軍扇、熊貓舉盾、赤狐持槍，三軍並肩迎戰">
+      </div>
+    </div>
+    <section class="modes" aria-label="三種遊玩方式">
+      <div class="wrap">
+        <a href="guide.html#start">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 6h24a5 5 0 0 1 5 5v24M14 11H4a5 5 0 0 1 10 0v25a6 6 0 0 0 6 6h18a6 6 0 0 0 6-6v-1H26v1a6 6 0 0 1-6 6M20 16h12m-12 6h12m-12 6h7"/></svg>
+          <div><h2>江湖闖關</h2><p>從第一手接氣學起，闖過三章九關，收集戰印與武學。</p></div>
+        </a>
+        <a href="guide.html#board">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="3"/><path d="M4 18h9m10 0h21M4 30h21m10 0h9M18 4v9m0 10v21M30 4v21m0 10v9"/><circle cx="18" cy="18" r="5"/><circle cx="30" cy="30" r="5" fill="currentColor"/></svg>
+          <div><h2>自由對戰</h2><p>從新手到困難共四級。可選經典無骰，或擲兩骰看天時。</p></div>
+        </a>
+        <a href="guide.html#online">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 43V5m30 38V5M9 10l12 6v13L9 23m30-13-12 6v13l12-6M4 43h10m20 0h10"/><circle cx="9" cy="5" r="2"/><circle cx="39" cy="5" r="2"/></svg>
+          <div><h2>網路雙人</h2><p>開邀請房與好友切磋，或快速配對，猜對手藏了哪一招。</p></div>
+        </a>
+      </div>
+    </section>
+    <section class="wrap lineup block" aria-labelledby="army">
+      <p class="kicker">兵種與技能</p>
+      <h2 id="army">這一手，派誰上陣？</h2>
+      <div class="squad">
+        <article>
+          <img src="art/general-idle.webp" width="160" height="164" alt="" loading="lazy">
+          <div><h3>虎將</h3><b>整隊救援 · 5 士氣</b><p>站在前線後方，救回身旁的傷兵。每方只有一名將軍。</p></div>
+        </article>
+        <article>
+          <img src="art/shield-idle.webp" width="160" height="164" alt="" loading="lazy">
+          <div><h3>熊貓盾兵</h3><b>架盾 · 4 士氣</b><p>佔住缺口，吸收來襲。下一輪架盾，替側翼爭取時間。</p></div>
+        </article>
+        <article>
+          <img src="art/spear-idle.webp" width="160" height="164" alt="" loading="lazy">
+          <div><h3>赤狐槍兵</h3><b>破陣突刺 · 5 士氣</b><p>從側面加入夾擊。接敵時使出突刺，突破敵軍防線。</p></div>
+        </article>
+      </div>
+      <a class="more" href="guide.html#units">比較三兵種數值與使用時機 <span aria-hidden="true">→</span></a>
+    </section>
+    <section class="showcase" aria-labelledby="steps">
+      <div class="wrap block">
+        <p class="kicker">實戰畫面</p>
+        <h2 id="steps">看懂一手棋，從落子到結算</h2>
+        <p>雙方每輪各走一手，先後手逐輪交換。佈陣公開，技能藏到兩人都確認的那一刻。</p>
+        <div class="gallery">
+          <figure>
+            <a href="art/a2-board.png" data-zoom><img src="art/a2-board.png" loading="lazy" alt="第一關白盾在 A2 接上 A1，暫時有兩個相鄰空格"></a>
+            <figcaption><h3>01　佈陣接氣</h3>A1 白盾困在角落。補一枚白盾到 A2，讓兩枚棋共用 B2 和 A3 兩口氣。</figcaption>
+          </figure>
+          <figure>
+            <a href="art/attack.png" data-zoom><img src="art/attack.png" loading="lazy" alt="第一輪交鋒，白方雙盾迎戰黑方盾兵與虎將"></a>
+            <figcaption><h3>02　暗選交鋒</h3>黑將落在 B2，封掉一口氣。黑盾亮出架盾，兩軍同時出手，兩枚白盾還活著。</figcaption>
+          </figure>
+          <figure>
+            <a href="art/round.png" data-zoom><img src="art/round.png" loading="lazy" alt="士氣帳顯示黑方架盾扣 4、逼氣加 3、連氣加 2，淨得 1"></a>
+            <figcaption><h3>03　看戰報</h3>黑方架盾花了 4 點士氣，卻靠逼氣和連氣拿回 5 點。打開戰報，找出下一局想改的那一手。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section class="wrap invitation" aria-labelledby="first">
+      <div><p class="kicker">第一關 · 學習接氣</p><h2 id="first">白盾只剩一口氣，你會下哪裡？</h2>
+      <p>進入「江湖闖關」，試著讓角落裡的白盾活過第一輪。</p></div>
+      <div class="actions"><a class="button primary" href="https://lzxpan.github.io/small-board-strategy/">立即遊玩 <span aria-hidden="true">↗</span></a><a class="button" href="guide.html">圖文教學</a></div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="../../index.html#games">← 工作室遊戲區</a><a href="guide.html">玩法教學</a><a href="#top">回到頁首 ↑</a></div></footer>
+</body>
+</html>
