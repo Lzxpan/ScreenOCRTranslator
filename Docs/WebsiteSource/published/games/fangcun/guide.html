@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15251f">
+  <title>方寸兵略玩法教學｜從第一手接氣到網路對戰</title>
+  <meta name="description" content="跟著實戰圖在 A2 下第一枚盾兵，學會看氣位、選技能、比士氣。另有天時骰表、闖關存檔及邀請好友對戰步驟。">
+  <link rel="icon" href="art/general-idle.webp">
+  <link rel="stylesheet" href="game.css">
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#start">跳到第一手教學</a>
+  <header class="mast">
+    <div class="wrap">
+      <a class="brand" href="../../index.html#games"><span aria-hidden="true">W</span>工具與創作工作室</a>
+      <nav aria-label="方寸兵略">
+        <a href="index.html">遊戲介紹</a>
+        <a href="guide.html" aria-current="page">玩法教學</a>
+        <a class="launch" href="https://lzxpan.github.io/small-board-strategy/">立即遊玩 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <header class="guide-banner">
+      <div class="wrap">
+        <p class="kicker">方寸兵略　·　圖文教學</p>
+        <h1>從第一手接氣開始</h1>
+        <p>先讓角落的白盾活下來，再學怎麼拿分。點圖可放大。</p>
+      </div>
+    </header>
+    <div class="wrap handbook">
+      <nav id="contents" class="toc" aria-label="教學章節">
+        <h2>教學目錄</h2>
+        <ol>
+          <li><a href="#start">第一局怎麼下</a></li>
+          <li><a href="#board">認識棋盤</a></li>
+          <li><a href="#units">三兵種與技能</a></li>
+          <li><a href="#turn">完成一手</a></li>
+          <li><a href="#air">接氣與包圍</a></li>
+          <li><a href="#combat">傷害與夾擊</a></li>
+          <li><a href="#weather">天時骰子</a></li>
+          <li><a href="#win">士氣與勝負</a></li>
+          <li><a href="#road">闖關與存檔</a></li>
+          <li><a href="#online">邀請好友對戰</a></li>
+        </ol>
+        <a class="to-top" href="#top">回到頁首 ↑</a>
+      </nav>
+      <article class="lessons">
+        <section id="start">
+          <h2>第一局怎麼下</h2>
+          <div class="pair">
+            <div>
+              <p>打開遊戲，點「江湖闖關」，選「學習接氣」，按「進入第 1 關」。你執白，先看棋盤左上角。</p>
+              <ol>
+                <li>白盾在 <b>A1</b>，右邊 B1 已被黑盾佔住。下方 A2 是它唯一相鄰的空格。</li>
+                <li>點「新募盾兵」，再點 <b>A2</b>。虛線框表示這一步還能修改。</li>
+                <li>保留「本手不施放」，看完戰鬥預覽，按一次「確認本手」。</li>
+              </ol>
+              <p>兩枚白盾都活過首輪，再撐到第 6 輪裁決，即可完成這一關的接氣任務。</p>
+            </div>
+            <figure><a href="art/a2-board.png" data-zoom><img src="art/a2-board.png" width="588" height="588" alt="第一關左上角，白盾在 A1，黑盾在 B1，A2 為準備落下的白盾，B2 和 A3 標上氣位"></a><figcaption>下在 A2，兩盾暫時共用 B2、A3 兩口氣。</figcaption></figure>
+          </div>
+          <div class="pair preview">
+            <figure><a href="art/confirm.png" data-zoom><img src="art/confirm.png" width="718" height="354" alt="戰鬥預覽寫著對手尚未佈陣，解圍分未定，下方是確認本手按鈕"></a></figure>
+            <p><strong>為什麼解圍分未定？</strong> 對手還能下棋。如果黑方佔了 B2，白盾只剩 A3 一氣。兩盾都能活過這輪，卻拿不到解圍的 5 點士氣。<a href="#air">看三步圖解 ↓</a></p>
+          </div>
+          <a class="button primary" href="https://lzxpan.github.io/small-board-strategy/">進入遊戲試第一手 <span aria-hidden="true">↗</span></a>
+          <a class="return" href="#contents">回教學目錄 ↑</a>
+        </section>
+        <section id="board">
+          <h2>認識棋盤</h2>
+          <p>在「自由對戰」選新手、進階、標準或困難。第一次練習可先選「經典無骰」，專心觀察棋形與技能。</p>
+          <details><summary>在哪裡選擇規則和電腦難度？</summary><p>從主選單點「自由對戰」。先選規則與對手，再按「開始對戰」。</p><figure class="wide"><a href="art/free-mode.png" data-zoom><img src="art/free-mode.png" width="600" height="400" loading="lazy" alt="自由對戰的兩個下拉選單，目前是天時骰子與新手"></a></figure></details>
+          <div class="pair">
+            <figure><a href="art/board.png" data-zoom><img src="art/board.png" loading="lazy" width="634" height="634" alt="白方預覽在 D3 下槍兵，黑將位於 D4，黑槍位於 E3，D2 及 C3 兩處是氣位"></a><figcaption>D3 白槍同時碰到 D4 黑將和 E3 黑槍。</figcaption></figure>
+            <div>
+              <p><b>位置</b>　左到右是 A 至 G，上到下是 1 至 7。D4 就是正中央。</p>
+              <p><b>陣營</b>　白甲配白圓牌，黑甲配黑切角牌。金框標示最近的落子。看清「你執白／黑」再走。</p>
+              <p><b>兵力</b>　「盾 13」代表盾兵還有 13 HP。點棋可查看陣營、兵種和氣位。上方兩條士氣是雙方全軍的分數。</p>
+              <p><b>先後手</b>　白方首輪先走，之後每輪交換。黑方在第 1 輪收尾，第 2 輪就能先下。</p>
+            </div>
+          </div>
+          <a class="return" href="#contents">回教學目錄 ↑</a>
+        </section>
+        <section id="units">
+          <h2>三兵種與技能</h2>
+          <p>下表是未修習的初始數值。攻擊分給相鄰敵人，防禦抵銷這一輪的合計來傷。</p>
+          <table class="troops">
+            <caption>基礎兵力與每次發動的士氣費</caption>
+            <thead><tr><th>兵種</th><th>攻</th><th>防</th><th>HP</th><th>技能／費用</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">將軍</th><td>5</td><td>2</td><td>16</td><td>整隊救援／5</td></tr>
+              <tr><th scope="row">盾兵</th><td>3</td><td>3</td><td>14</td><td>架盾／4</td></tr>
+              <tr><th scope="row">槍兵</th><td>6</td><td>1</td><td>10</td><td>破陣突刺／5</td></tr>
+            </tbody>
+          </table>
+          <ul>
+            <li><b>虎將</b>能替上下左右一枚受傷的舊友軍補 4 HP，最多補到滿血。不能自療。每方只有一名，陣亡後無法補招。</li>
+            <li><b>熊貓盾兵</b>架盾後本輪自身防禦 +3，適合守住缺口。若來傷很低，先看預覽，考慮省下士氣。</li>
+            <li><b>赤狐槍兵</b>突刺後本輪總攻擊 +3。想把火力集中在一枚敵棋上，就別讓槍兵同時碰到太多敵人。</li>
+          </ul>
+          <details><summary>將軍怎麼升級？撤回能補血嗎？</summary>
+            <p>將軍有分到正值攻擊、該敵方小兵同輪陣亡，且將軍存活，才記戰功。累計 2 名升至 Lv.2，上限 18 HP、救援 5。累計 5 名升至 Lv.3，攻擊 6、救援 6。升級不會補血。</p>
+            <p>只有將軍可撤回，耗一手與 5 士氣。重派再花一手，保留原 HP、戰功、等級與已計分紀錄。</p>
+          </details>
+          <a class="return" href="#contents">回教學目錄 ↑</a>
+        </section>
+        <section id="turn">
+          <h2>完成一手</h2>
+          <ol>
+            <li><b>佈陣。</b>部署一枚棋、撤回將軍或略過佈陣。略過仍可選技能，棋盤也會照常交戰。</li>
+            <li><b>暗選。</b>預設不施放，每方每輪最多一招。展開技能，只有一位合格的施放者時會自動選中，有多位就點棋選擇。救援還要點選傷兵。本輪新下或重派的棋可普攻，但不能施法或被技能直接指定。</li>
+            <li><b>看預覽。</b>檢查新棋和舊棋的死活。預估假設對手不放技，尚未佈陣的對手還能改變棋面。單人模式的反制警告表示有這種可能。</li>
+            <li><b>確認。</b>送出後不能反悔。後手看得到先手佈陣，雙方都確認才揭露技能。架盾或突刺若結算時沒接敵，便不發動也不扣費。</li>
+          </ol>
+          <figure class="wide"><a href="art/formation4.png" data-zoom><img src="art/formation4.png" loading="lazy" width="1200" height="1080" alt="第四輪戰鬥預覽，E5 新下的白盾能存活，但原有的 C5 白將面臨陣亡"></a><figcaption>這次預覽中，E5 的新盾能活，原本在 C5 的白將卻會倒。確認前可換一格再比。</figcaption></figure>
+          <a class="return" href="#contents">回教學目錄 ↑</a>
+        </section>
+        <section id="air">
+          <h2>接氣與包圍</h2>
+          <p>同色棋沿上下左右連成一串，共用旁邊的空格，每個空格算一口氣。斜角、盤外都不算。新棋落下後，整串至少要有一氣。舊棋被封到零氣仍能作戰。</p>
+          <fieldset class="diagram">
+            <legend>試看第一關左上角的變化</legend>
+            <input type="radio" name="step" id="s1" checked><label for="s1">1　原盤</label>
+            <input type="radio" name="step" id="s2"><label for="s2">2　接氣</label>
+            <input type="radio" name="step" id="s3"><label for="s3">3　反制</label>
+            <div class="example">
+              <div class="corner" aria-hidden="true">
+                <span data-cell="A1"><i>盾</i></span><span data-cell="B1"><i class="black">盾</i></span><span data-cell="C1"></span>
+                <span data-cell="A2"><i class="air first">氣</i><i class="ally">盾</i></span><span data-cell="B2"><i class="air second">氣</i><i class="black third">將</i></span><span data-cell="C2"></span>
+                <span data-cell="A3"><i class="air ally">氣</i></span><span data-cell="B3"></span><span data-cell="C3"></span>
+              </div>
+              <div class="first"><h3>白盾剩 1 氣</h3><p>黑盾卡在 B1。A1 白盾只剩 A2 可接，點「接氣」試試。</p></div>
+              <div class="second"><h3>雙盾共用 2 氣</h3><p>白下 A2，接通 A1。若 B2、A3 都留空且兩盾存活，白方可拿解圍 +5。黑方還能反制。</p></div>
+              <div class="third"><h3>雙盾活著，解圍 +0</h3><p>黑將佔 B2，白方只剩 A3 一氣。這一局 A1 剩 13 HP、A2 剩 11 HP。兩盾存活，仍少一氣才有分。</p></div>
+            </div>
+          </fieldset>
+          <p>以下以雙方都佈陣完成的棋面判氣，交戰後再核對存活。<strong>每方每輪棋形合計最多 +10。</strong></p>
+          <dl class="scores">
+            <dt>連氣 +2</dt><dd>新部署的棋與相鄰舊友軍都存活、至少一枚接敵，棋串有兩氣以上。若同串包含上輪取得連氣分的那枚棋，本次改得 +1。</dd>
+            <dt>解圍 +5</dt><dd>若少了你這手，正在接敵的舊友軍只剩一氣。下在它身旁讓整串至少有兩氣，且兩棋都存活，就拿解圍分，不另加連氣。</dd>
+            <dt>逼氣 +3</dt><dd>佔掉一口氣，讓敵串只剩一氣。每有一枚接敵、存活且未計過的敵方舊棋，我方得 3 點。</dd>
+            <dt>包圍 +6</dt><dd>敵棋零氣、接敵且戰後存活才得分。已領逼氣的同一枚只補 3 點。當輪陣亡只計擊殺。</dd>
+          </dl>
+          <p>封頂時依包圍、解圍、逼氣、連氣的順序入帳。同一枚已計過的棋不能靠撤回重派重領，因封頂未拿滿也會留下紀錄。</p>
+          <a class="return" href="#contents">回教學目錄 ↑</a>
+        </section>
+        <section id="combat">
+          <h2>傷害與夾擊</h2>
+          <div class="pair">
+            <figure><a href="art/attack.png" data-zoom><img src="art/attack.png" loading="lazy" width="640" height="553" alt="第一關黑方在 B2 補將，雙方同時交鋒，兩枚白盾剩下 13 和 11 HP"></a><figcaption>畫面會先顯示實補量，再讓雙方同時出手。</figcaption></figure>
+            <div>
+              <p><b>換一個單挑例子。</b> 白槍 D4 和黑盾 D5 滿血相鄰，沒有技能、天時或其他加成。</p>
+              <p>白槍攻 6，扣掉黑盾防 3，黑盾受傷 3，剩 <strong>11／14 HP</strong>。</p>
+              <p>黑盾攻 3，扣掉白槍防 1，白槍受傷 2，剩 <strong>8／10 HP</strong>。兩邊同時扣血，將死的棋依然會出手。</p>
+            </div>
+          </div>
+          <details><summary>一次接觸多名敵人，傷害怎麼算？</summary>
+            <p>基礎攻擊加天時、技能、士氣和相鄰友軍支援（每枚 +1，最多 +2）。整串剩一氣扣 1，零氣扣 2，總攻擊最低為 1。</p>
+            <p>先治療，再把每枚棋的總攻擊平均分給相鄰敵人。餘數先給補血後 HP 較低者，同分先上後下、同排先左後右。</p>
+            <p>同一目標受兩、三、四面夾擊，有正值來襲時，總來傷分別再加 2、3、4。最後只扣一次防禦。有來傷至少扣 1 HP，來傷為零則不受傷。點棋查看各來源的攻擊份額與合計實扣。</p>
+          </details>
+          <a class="return" href="#contents">回教學目錄 ↑</a>
+        </section>
+        <section id="weather">
+          <h2>天時骰子</h2>
+          <p>兩邊每輪各擲兩骰，合計點數只影響當輪己方全軍攻擊。雙方點數在首次佈陣前已確定，略過動畫不重擲。「經典無骰」沒有這項修正。</p>
+          <table class="dice"><caption>兩骰合計與攻擊修正</caption>
+            <thead><tr><th>合計</th><th>2</th><th>3</th><th>4</th><th>5–8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr></thead>
+            <tbody><tr><th scope="row">攻擊</th><td>−3</td><td>−2</td><td>−1</td><td>0</td><td>+1</td><td>+2</td><td>+3</td><td>+4</td></tr></tbody>
+          </table>
+          <p>逆風時先看有沒有舊棋會倒，順風時試試側面夾擊。防禦、HP、治療量與技能費都不受骰子影響。</p>
+          <a class="return" href="#contents">回教學目錄 ↑</a>
+        </section>
+        <section id="win">
+          <h2>士氣與勝負</h2>
+          <div class="pair">
+            <div>
+              <p>雙方各從 50 出發。擊倒盾兵或槍兵，自己 +3、敵方 −5。擊倒將軍，自己 +8、敵方 −14。</p>
+              <p>支付撤回和技能費後至少要剩 1 點。扣費後仍有 75 以上，全軍當輪攻擊 +1。本輪尚未入帳的收入不能先花。</p>
+              <p>完整結算後，自己達 100 或敵方歸零即可勝出。雙方同為 0 或同為 100 才平手。一般對戰第 24 輪仍未分勝負，先比士氣，再比在場與備戰活棋的總 HP，仍同分就和棋。闖關輪數以關卡為準。</p>
+            </div>
+            <figure><a href="art/round.png" data-zoom><img src="art/round.png" loading="lazy" width="720" height="876" alt="第一輪雙方士氣帳，白方 50 不變，黑方從 50 增至 51"></a><figcaption>第一關這次實戰，黑方 50 − 4 架盾 + 3 逼氣 + 2 連氣，最後為 51。</figcaption></figure>
+          </div>
+          <p>從「戰報／更多」打開「結算／戰報」。想找下一局的改法，終局後點選「回看第 N 輪」，比較落子前與結算後的差別。</p>
+          <a class="return" href="#contents">回教學目錄 ↑</a>
+        </section>
+        <section id="road">
+          <h2>闖關與存檔</h2>
+          <p>三章共九關。打贏即可通關，勝出時完成該關的額外挑戰、部署將軍並讓他存活，各多一枚戰印。第 1、3 關也能靠任務取得一枚戰印通關。若任一方士氣達 0 或 100，就按勝負判定，不能另靠任務通關。</p>
+          <div class="pair">
+            <figure><a href="art/journey.png" data-zoom><img src="art/journey.png" loading="lazy" width="600" height="726" alt="江湖闖關選單，第一關學習接氣的任務通關與額外戰印分開顯示"></a><figcaption>第一關接氣求生，第二關練盾槍配合。</figcaption></figure>
+            <div>
+              <p><b>第三關「鐵壁門主」</b>要走任務路線，須撐到第 16 輪裁決，至少 6 輪取得連氣或解圍分，並保有至少 20 士氣。</p>
+              <p>第 1、4 關首次通關各有一點修習，可在「藏經閣」替兵種增加 HP。挑一門武學，每局強化一次對應技能。修習與武學只適用闖關。</p>
+              <p>換裝置前，到「藏經閣」展開「本機存檔與備份」，按「匯出 JSON」。到新裝置選「匯入存檔」。</p>
+              <details><summary>查看備份按鈕位置</summary><a href="art/library.png" data-zoom><img src="art/library.png" width="600" height="838" loading="lazy" alt="藏經閣的修習、武學、棋盤、稱號與匯出及匯入按鈕"></a></details>
+            </div>
+          </div>
+          <p>闖關進度和收藏保存在目前的瀏覽器。歷史戰報只存在本機，正式與對照局各保留最近 20 場完賽紀錄，不隨闖關備份轉移。</p>
+          <a class="return" href="#contents">回教學目錄 ↑</a>
+        </section>
+        <section id="online">
+          <h2>邀請好友對戰</h2>
+          <ol>
+            <li>雙方都進「網路雙人」，選同樣的規則，按「進入網路大廳」。請使用相容的遊戲版本。</li>
+            <li>一人按「建立邀請房」，把連結或 8 碼邀請碼傳給好友。好友開連結，或輸入邀請碼按「加入」。也可以各自按「快速配對」尋找玩家。</li>
+            <li>入房後各選先手或後手。如果兩人選擇相同，由系統抽籤。首輪先手執白，房主也可能執黑。</li>
+            <li>對戰期間兩人都要保留遊戲頁。連線恢復時先看畫面提示，需要查狀態可到「戰報／更多」查看「連線診斷」。</li>
+          </ol>
+          <p>想讓對局快一點，可在「設定」把交戰調成「直接結算」。只改你這台裝置的演出，對手可照常觀看。</p>
+          <a class="return" href="#contents">回教學目錄 ↑</a>
+        </section>
+        <div class="actions">
+          <a class="button primary" href="https://lzxpan.github.io/small-board-strategy/">立即遊玩 <span aria-hidden="true">↗</span></a>
+          <a class="button" href="index.html">遊戲介紹</a>
+        </div>
+        <p class="note">教學依據《方寸兵略》v0.1.27 · fc-rules-9。續玩舊局以開局時的規則為準。</p>
+      </article>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="../../index.html#games">← 工作室遊戲區</a><a href="index.html">遊戲介紹</a><a href="#top">回到頁首 ↑</a></div></footer>
+</body>
+</html>

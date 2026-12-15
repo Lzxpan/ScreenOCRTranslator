@@ -1,10 +1,18 @@
-# ScreenOCRTranslator 教學網站
+# 工具與創作工作室網站
 
 [開啟網站](https://tools-creative-workshop.lzxpan.chatgpt.site/)
 
-`published/` 保存現行的 HTML、CSS、JavaScript、字幕、流程圖及授權文字。來源 commit 與素材雜湊記錄於 `published-manifest.json`。
+`published/` 保存首頁、ScreenOCRTranslator 教學、《方寸兵略》遊戲介紹與玩法教學。來源 commit 與素材雜湊記錄於 `published-manifest.json`。其中 `sites_version` 和 `sites_source_commit` 指向上次核對的 Sites 來源。`pending_sites_changes` 標示尚待發布到原站的變動。發布後核對原站內容，更新來源版本、commit 和雜湊，再移除已發布的項目。
 
 首頁可直接下載 EXE、完整來源 ZIP，或在相鄰入口選擇圖文教學與教學影片。圖文教學有獨立目錄、分章步驟、可放大的截圖及完整手冊。版本集中在版本歷程，下載資訊保留檔案大小及 SHA-256；完整來源包使用 GitHub Release 的具名附件，與 GitHub 自動產生的 Source code ZIP 不同。
+
+## 遊戲區與《方寸兵略》
+
+首頁的 `#games` 連到 [遊戲介紹](published/games/fangcun/index.html) 與 [玩法教學](published/games/fangcun/guide.html)。遊玩入口均連到 [遊戲主選單](https://lzxpan.github.io/small-board-strategy/)，保留原遊戲網址與瀏覽器儲存空間。遊戲本體由原專案維護。
+
+圖文與數值依據 [v0.1.27 遊戲來源](https://github.com/Lzxpan/small-board-strategy/tree/61579403c88af5b282d4e2690b7fb6fb2a6bfed2)。`games/fangcun/art/` 內含原遊戲角色、山水、字型與授權，以及同版本本機 Chromium 的實戰截圖，均隨網站來源一起複製。規則有改動時需核對教學的棋形分、首關任務、技能、天時與勝負條件。
+
+更新原 Sites 專案時，先確認最新首頁。若有更新，保留其他作品，只合併本次首頁的導言、分類、遊戲卡與樣式引用，加入 `games/fangcun/`。保留原站獨立保存的貼圖、教學影片和圖片。未帶媒體的來源預覽不能整站覆蓋原站。
 
 ## 取得現行頁面
 
@@ -15,6 +23,12 @@ python build_site.py --published --output C:\ScreenOCR-Website-Current
 ```
 
 頁面會放在 `C:\ScreenOCR-Website-Current\Website`。這個指令只複製清單內的現行檔案，並核對 SHA-256，不重新套用舊版版型。
+
+可先測試建置結果中的遊戲連結、錨點、圖片、字型與雜湊。此檢查將另存的公開媒體列為待驗。取得全部媒體後再做下方的完整檢查。
+
+```powershell
+python test_fangcun.py C:\ScreenOCR-Website-Current\Website
+```
 
 ## 補上教學圖片與影片
 

@@ -18,6 +18,7 @@
     .sticker-content{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:center;gap:20px}.sticker-preview img{display:block;width:112px;height:112px;object-fit:contain}.sticker-card .sticker-credit{font-size:.875rem;margin-bottom:8px}.sticker-link{display:inline-block;min-height:44px;margin-top:12px;padding:8px 0;color:var(--lime);text-decoration:underline;text-underline-offset:.2em}
     @media(max-width:420px){.sticker-content{grid-template-columns:96px minmax(0,1fr);gap:16px}.sticker-preview img{width:96px;height:96px}}
   </style>
+  <link rel="stylesheet" href="games/fangcun/workshop.css">
 <link rel="icon" href="screenocrtranslator/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="screenocrtranslator/css/download-counter.css"><script defer src="screenocrtranslator/js/download-counter.js"></script></head>
 <body id="top">
   <a class="skip" href="#tools">跳至工具作品</a>
@@ -28,12 +29,12 @@
     </header>
     <main>
       <section class="hero" aria-labelledby="intro-title">
-        <div><p class="eyebrow">PERSONAL WORKSHOP</p><h1 id="intro-title">實用工具，<span>個人創作。</span></h1><p class="lead">自製工具的用途、畫面與下載資訊，都放在這裡。</p></div>
+        <div><p class="eyebrow">PERSONAL WORKSHOP</p><h1 id="intro-title">實用工具，<span>個人創作。</span></h1><p class="lead">下載自製工具，來一局策略棋戰，或看看金仔的 LINE 貼圖。</p></div>
         <span class="hero-note" aria-hidden="true">TOOLS / PLAY / EXPRESSION</span>
       </section>
       <nav class="categories" aria-label="瀏覽作品">
         <a class="category" href="#tools"><span class="category-top"><span>TOOLS</span><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="4" y="9" width="20" height="15" rx="2"/><path d="M10 9V5h8v4M4 15h20M12 15v3h4v-3"/></svg></span><span class="category-bottom"><span><strong>工具</strong><small>介紹與下載</small></span><span class="category-index" aria-hidden="true">01</span></span></a>
-        <a class="category" href="#games"><span class="category-top"><span>GAMES</span><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M9 9h10c2 0 3 1 4 4l2 7c1 4-3 5-5 2l-3-3h-6l-3 3c-2 3-6 2-5-2l2-7c1-3 2-4 4-4ZM8 12v6M5 15h6"/><circle cx="19" cy="13" r=".8"/><circle cx="22" cy="16" r=".8"/></svg></span><span class="category-bottom"><span><strong>遊戲</strong><small>未來作品</small></span><span class="category-index" aria-hidden="true">02</span></span></a>
+        <a class="category" href="#games"><span class="category-top"><span>GAMES</span><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M9 9h10c2 0 3 1 4 4l2 7c1 4-3 5-5 2l-3-3h-6l-3 3c-2 3-6 2-5-2l2-7c1-3 2-4 4-4ZM8 12v6M5 15h6"/><circle cx="19" cy="13" r=".8"/><circle cx="22" cy="16" r=".8"/></svg></span><span class="category-bottom"><span><strong>遊戲</strong><small>方寸兵略</small></span><span class="category-index" aria-hidden="true">02</span></span></a>
         <a class="category" href="#stickers"><span class="category-top"><span>LINE STICKERS</span><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M23 17V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h10l6-6ZM17 23v-4a2 2 0 0 1 2-2h4M10 15c2 3 6 3 8 0"/><path d="M10 10h.1M18 10h.1" stroke-width="2.6"/></svg></span><span class="category-bottom"><span><strong>LINE 貼圖</strong><small>金仔的可愛日常</small></span><span class="category-index" aria-hidden="true">03</span></span></a>
       </nav>
       <section class="section" id="tools" aria-labelledby="tools-title">
@@ -50,7 +51,22 @@
           <p class="tool-details">Windows x64 · <a href="screenocrtranslator/tutorials/downloads.html#download-files">下載資訊與 SHA-256</a> · <a href="screenocrtranslator/index.html">完整操作教學</a></p>
         </div></div></section>
       <div class="future">
-        <section class="section" id="games" aria-labelledby="games-title"><div class="section-heading"><div><span class="section-label">02 / GAMES</span><h2 id="games-title">遊戲</h2></div></div><div class="future-card"><div class="future-card-top"><h3>個人製作的遊戲</h3><span class="status">未來作品</span></div><p>尚未加入遊戲作品。</p></div></section>
+        <section class="section" id="games" aria-labelledby="games-title"><div class="section-heading"><div><span class="section-label">02 / GAMES</span><h2 id="games-title">遊戲</h2></div></div><article class="fc-feature">
+          <a class="fc-cover" href="games/fangcun/index.html" aria-label="閱讀方寸兵略遊戲介紹">
+            <h3>方寸兵略</h3>
+            <span>落子成陣，方寸定乾坤</span>
+            <img loading="lazy" src="games/fangcun/art/roster.webp" alt="虎將、熊貓盾兵與赤狐槍兵" width="1536" height="1024">
+          </a>
+          <div class="fc-info">
+            <p class="fc-tags">策略棋戰 · 單人闖關 · 網路雙人 · 免安裝</p>
+            <p>在 7×7 棋盤上率領虎將、熊貓盾兵與赤狐槍兵。接住友軍最後一口氣，或搶先夾擊，換一格就能改變戰局。</p>
+            <nav class="fc-actions" aria-label="方寸兵略">
+              <a href="https://lzxpan.github.io/small-board-strategy/">立即遊玩 <span aria-hidden="true">↗</span></a>
+              <a href="games/fangcun/index.html">遊戲介紹</a>
+              <a href="games/fangcun/guide.html">玩法教學</a>
+            </nav>
+          </div>
+        </article></section>
         <section class="section" id="stickers" aria-labelledby="stickers-title"><div class="section-heading"><div><span class="section-label">03 / LINE STICKERS</span><h2 id="stickers-title">LINE 貼圖</h2></div></div><div class="future-card sticker-card"><div class="sticker-content"><a class="sticker-preview" href="https://store.line.me/stickershop/product/37011594/zh-Hant" target="_blank" rel="noopener" aria-label="到 LINE STORE 查看金仔的可愛日常"><img src="assets/line-37011594.png?v=7d9a8a2f8d7c" width="240" height="240" loading="lazy" alt="橘貓金仔舉起前腳打招呼的貼圖預覽"></a><div><h3>金仔的可愛日常</h3><p class="sticker-credit">Kinzai Studio</p><p>橘貓金仔的日常表情、招呼與節慶祝福。</p><a class="sticker-link" href="https://store.line.me/stickershop/product/37011594/zh-Hant" target="_blank" rel="noopener">到 LINE STORE 看貼圖</a></div></div></div></section>
       </div>
     </main>
