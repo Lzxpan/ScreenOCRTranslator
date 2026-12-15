@@ -315,13 +315,13 @@
     },
     {
       "path": "games/fangcun/workshop.css",
-      "bytes": 1847,
-      "sha256": "BCDA14A79B9E71B57D9B92F7A8371FA7166821B2E99BC2D8E6393FACD0348217"
+      "bytes": 1980,
+      "sha256": "F26A706E09F485931A2BF1FE4363A91CA79E4FED2DFADED61F307E33C7EC83F5"
     },
     {
       "path": "index.html",
-      "bytes": 15050,
-      "sha256": "C86C6AC36744EBA23748A6FA66BA25072932E374651798AFB9F23B0A72750AB6"
+      "bytes": 15034,
+      "sha256": "EE3D4078265C17628133838412B651ED988CA9D74EF49B3DCFC3D5703DDA73CF"
     },
     {
       "path": "screenocrtranslator/assets/favicon.svg",
