@@ -6,11 +6,11 @@
 
 首頁可直接下載 EXE、完整來源 ZIP，或在相鄰入口選擇圖文教學與教學影片。圖文教學有獨立目錄、分章步驟、可放大的截圖及完整手冊。版本集中在版本歷程，下載資訊保留檔案大小及 SHA-256；完整來源包使用 GitHub Release 的具名附件，與 GitHub 自動產生的 Source code ZIP 不同。
 
-## 遊戲區與《方寸兵略》
+## 遊戲區
 
-首頁 `#games` 內的《方寸兵略》整張卡片直接開啟[遊戲官網](https://lzxpan.github.io/small-board-strategy/)。遊戲及教學由遊戲專案維護，沿用原網址和存檔。先前的 `games/fangcun/` 素材只作存檔，已從工作室建置清單移除。
+首頁導覽、分類和 `#games` 卡片都開啟[遊戲一覽](https://lzxpan.github.io/small-board-strategy/games/)，由玩家選擇遊戲、介紹、教學或開始遊玩。新增遊戲時只需更新 [GitHub Pages 列表](https://github.com/Lzxpan/small-board-strategy/tree/main/games)，沿用同一個入口。先前的 `games/fangcun/` 素材只作存檔，不在工作室建置清單中。
 
-本次只需在原站最新 `index.html` 合入「遊戲」分類文字和 `#games` 區段。保留其他作品、導言、下載統計、貼圖、影片和圖片。無須複製子目錄或更換整站。
+首次發布只需在原站最新的 `index.html` 合入導覽列「遊戲」連結、遊戲分類和 `#games` 區段。保留其他作品、導言、下載統計、貼圖、影片和圖片。無須複製子目錄或更換整站。
 
 ## 取得現行頁面
 
