@@ -2,17 +2,15 @@
 
 [開啟網站](https://tools-creative-workshop.lzxpan.chatgpt.site/)
 
-`published/` 保存首頁、ScreenOCRTranslator 教學、《方寸兵略》遊戲介紹與玩法教學。來源 commit 與素材雜湊記錄於 `published-manifest.json`。其中 `sites_version` 和 `sites_source_commit` 指向上次核對的 Sites 來源。`pending_sites_changes` 標示尚待發布到原站的變動。發布後核對原站內容，更新來源版本、commit 和雜湊，再移除已發布的項目。
+`published/` 保存首頁、ScreenOCRTranslator 教學與遊戲入口。來源 commit 與素材雜湊記錄於 `published-manifest.json`。其中 `sites_version` 和 `sites_source_commit` 指向上次核對的 Sites 來源。`pending_sites_changes` 標示尚待發布到原站的變動。發布後核對原站內容，更新來源版本、commit 和雜湊，再移除已發布的項目。
 
 首頁可直接下載 EXE、完整來源 ZIP，或在相鄰入口選擇圖文教學與教學影片。圖文教學有獨立目錄、分章步驟、可放大的截圖及完整手冊。版本集中在版本歷程，下載資訊保留檔案大小及 SHA-256；完整來源包使用 GitHub Release 的具名附件，與 GitHub 自動產生的 Source code ZIP 不同。
 
 ## 遊戲區與《方寸兵略》
 
-首頁的 `#games` 連到 [遊戲介紹](published/games/fangcun/index.html) 與 [玩法教學](published/games/fangcun/guide.html)。遊玩入口均連到 [遊戲主選單](https://lzxpan.github.io/small-board-strategy/)，保留原遊戲網址與瀏覽器儲存空間。遊戲本體由原專案維護。
+首頁 `#games` 內的《方寸兵略》整張卡片直接開啟[遊戲官網](https://lzxpan.github.io/small-board-strategy/)。遊戲及教學由遊戲專案維護，沿用原網址和存檔。先前的 `games/fangcun/` 素材只作存檔，已從工作室建置清單移除。
 
-圖文與數值依據 [v0.1.27 遊戲來源](https://github.com/Lzxpan/small-board-strategy/tree/61579403c88af5b282d4e2690b7fb6fb2a6bfed2)。`games/fangcun/art/` 內含原遊戲角色、山水、字型與授權，以及同版本本機 Chromium 的實戰截圖，均隨網站來源一起複製。規則有改動時需核對教學的棋形分、首關任務、技能、天時與勝負條件。
-
-更新原 Sites 專案時，先確認最新首頁。若有更新，保留其他作品，只合併首頁的遊戲分類項目與 `#games` 區段（含遊戲專用樣式引用），加入 `games/fangcun/`。保留原站獨立保存的貼圖、教學影片和圖片。未帶媒體的來源預覽不能整站覆蓋原站。
+本次只需在原站最新 `index.html` 合入「遊戲」分類文字和 `#games` 區段。保留其他作品、導言、下載統計、貼圖、影片和圖片。無須複製子目錄或更換整站。
 
 ## 取得現行頁面
 
