@@ -8,9 +8,9 @@
 
 ## 遊戲區
 
-首頁導覽、分類和 `#games` 卡片都開啟[遊戲一覽](https://lzxpan.github.io/small-board-strategy/games/)，由玩家選擇遊戲、介紹、教學或開始遊玩。新增遊戲時只需更新 [GitHub Pages 列表](https://github.com/Lzxpan/small-board-strategy/tree/main/games)，沿用同一個入口。先前的 `games/fangcun/` 素材只作存檔，不在工作室建置清單中。
+首頁「02 / GAMES」左側的《方寸兵略》作品卡有兩個入口。「立即遊玩」另開[遊戲主選單](https://lzxpan.github.io/small-board-strategy/)，「遊戲一覽」可選作品、介紹及教學。虎將圖片沿用遊戲官網的公開素材。既有的首頁導覽和分類連結維持原樣。
 
-首次發布只需在原站最新的 `index.html` 合入導覽列「遊戲」連結、遊戲分類和 `#games` 區段。保留其他作品、導言、下載統計、貼圖、影片和圖片。無須複製子目錄或更換整站。
+原站若仍顯示「尚未加入遊戲作品」，只替換 `index.html` 內 `#games` 標題下的預留卡片，保留其他區塊、導覽和媒體。無須複製遊戲程式或子目錄。日後新增作品可更新 [GitHub Pages 列表](https://github.com/Lzxpan/small-board-strategy/tree/main/games)。
 
 ## 取得現行頁面
 
