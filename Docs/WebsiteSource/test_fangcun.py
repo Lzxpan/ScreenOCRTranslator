@@ -7,7 +7,8 @@ import sys
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(sys.argv[1]).resolve()
-CATALOG = 'https://lzxpan.github.io/small-board-strategy/games/'
+PLAY = 'https://lzxpan.github.io/small-board-strategy/'
+CATALOG = PLAY + 'games/'
 manifest = json.loads(Path(__file__).with_name('published-manifest.json').read_text(encoding='utf-8'))
 optional = {ROOT / item['path'] for item in manifest['media']}
 
@@ -48,8 +49,11 @@ pages = {path: Page(path) for path in ROOT.rglob('*.html')}
 home = pages[ROOT / 'index.html']
 assert 'games' in home.ids
 assert home.refs.count(CATALOG) == 3
-assert [a['href'] for a in home.game_links] == [CATALOG]
-assert 'https://lzxpan.github.io/small-board-strategy/' not in home.refs
+play, catalog = home.game_links
+assert play['href'] == PLAY and '方寸兵略' in play['aria-label']
+assert play['target'] == '_blank' and 'noopener' in play['rel'].split()
+assert catalog['href'] == CATALOG
+assert home.refs.count(PLAY) == 1
 assert not any('games/fangcun/' in ref for ref in home.refs)
 assert not any(item['path'].startswith('games/fangcun/') for item in manifest['files'])
 
@@ -68,5 +72,5 @@ for path, page in pages.items():
         if url.fragment and target in pages:
             assert unquote(url.fragment) in pages[target].ids, (path, ref)
         checked += 1
-print(f'PASS: {len(pages)} pages, {checked} local references, 3 links to the game catalog.')
+print(f'PASS: {len(pages)} pages, {checked} local references, 1 direct play link inside #games, 3 catalog links.')
 print(f'{len(external_media)} separately hosted media files referenced but absent. Not verified.')
