@@ -1,4 +1,4 @@
-"""Check a built source-only workshop, including the direct Fangcun link."""
+"""Check a built source-only workshop, including the game catalog entries."""
 from hashlib import sha256
 from html.parser import HTMLParser
 import json
@@ -7,7 +7,7 @@ import sys
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(sys.argv[1]).resolve()
-PLAY = 'https://lzxpan.github.io/small-board-strategy/'
+CATALOG = 'https://lzxpan.github.io/small-board-strategy/games/'
 manifest = json.loads(Path(__file__).with_name('published-manifest.json').read_text(encoding='utf-8'))
 optional = {ROOT / item['path'] for item in manifest['media']}
 
@@ -28,7 +28,7 @@ class Page(HTMLParser):
             self.ids.add(values['id'])
         if tag == 'section' and values.get('id') == 'games':
             self.in_games = True
-        if self.in_games and tag == 'a' and '方寸兵略' in values.get('aria-label', ''):
+        if self.in_games and tag == 'a':
             self.game_links.append(values)
         self.refs.extend(values[k] for k in ['href', 'src', 'poster'] if values.get(k))
 
@@ -46,11 +46,10 @@ for item in manifest['files'] + manifest['media']:
 
 pages = {path: Page(path) for path in ROOT.rglob('*.html')}
 home = pages[ROOT / 'index.html']
-assert 'games' in home.ids and '#games' in home.refs
-assert len(home.game_links) == 1, home.game_links
-link = home.game_links[0]
-assert link['href'] == PLAY and link['target'] == '_blank'
-assert 'noopener' in link['rel'].split()
+assert 'games' in home.ids
+assert home.refs.count(CATALOG) == 3
+assert [a['href'] for a in home.game_links] == [CATALOG]
+assert 'https://lzxpan.github.io/small-board-strategy/' not in home.refs
 assert not any('games/fangcun/' in ref for ref in home.refs)
 assert not any(item['path'].startswith('games/fangcun/') for item in manifest['files'])
 
@@ -69,5 +68,5 @@ for path, page in pages.items():
         if url.fragment and target in pages:
             assert unquote(url.fragment) in pages[target].ids, (path, ref)
         checked += 1
-print(f'PASS: {len(pages)} pages, {checked} local references, 1 direct Fangcun link.')
+print(f'PASS: {len(pages)} pages, {checked} local references, 3 links to the game catalog.')
 print(f'{len(external_media)} separately hosted media files referenced but absent. Not verified.')
